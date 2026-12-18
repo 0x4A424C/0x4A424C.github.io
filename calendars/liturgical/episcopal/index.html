@@ -209,6 +209,69 @@
     color: #5b21b6;
     border-color: #ddd6fe;
   }
+  .pill.devotion-pill {
+    background: #f3e8ee;
+    color: #6e2b4b;
+    border-color: #d8b4c6;
+  }
+  .pill.trial-pill {
+    background: #fef3c7;
+    color: #92400e;
+    border-color: #fcd34d;
+  }
+  .mini-tag.trial {
+    background: #fef3c7;
+    color: #92400e;
+  }
+  .inline-trial-pill {
+    font-size: 0.68rem;
+    padding: 1px 7px;
+    margin-right: 4px;
+    vertical-align: baseline;
+  }
+  .pill.principal-pill { background: #fef3c7; color: #78350f; border-color: #d97706; }
+  .pill.lord-pill { background: #e0f2fe; color: #0c4a6e; border-color: #7dd3fc; }
+  .pill.major-pill { background: #dcfce7; color: #14532d; border-color: #86efac; }
+  .pill.fast-pill { background: #fee2e2; color: #7f1d1d; border-color: #fca5a5; }
+  .mini-tag.principal { background: #fef3c7; color: #78350f; }
+  .mini-tag.lord { background: #e0f2fe; color: #0c4a6e; }
+  .mini-tag.major { background: #dcfce7; color: #14532d; }
+  .mini-tag.fast { background: #fee2e2; color: #7f1d1d; }
+  .cel-pills { display: flex; flex-wrap: wrap; gap: 4px; margin-top: 5px; }
+  .cel-pills .pill { font-size: 0.66rem; padding: 1px 7px; }
+  .day-divider {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin: 10px 0;
+    color: #422006;
+    font-size: 0.76rem;
+    font-weight: 800;
+    letter-spacing: 0.07em;
+    text-transform: uppercase;
+  }
+  .day-divider::before,
+  .day-divider::after {
+    content: "";
+    flex: 1;
+    border-top: 2px solid #eab308;
+  }
+  .day-divider span {
+    padding: 3px 12px;
+    border: 2px solid #ca8a04;
+    border-radius: 999px;
+    background: #fef08a;
+    color: #422006;
+  }
+  .devotion-box {
+    margin-top: 6px;
+    padding: 7px 10px;
+    border-radius: 7px;
+    background: #faf5ff;
+    border: 1px solid #d8b4fe;
+    font-size: 0.77rem;
+    line-height: 1.45;
+  }
 
   .weekdays {
     display: grid;
@@ -354,6 +417,7 @@
   .mini-tag.station { background: #f4e2e2; color: #731d1d; }
   .mini-tag.eve { background: #fdf3dc; color: #6e4e0c; }
   .mini-tag.opt { background: #ede9fe; color: #5b21b6; }
+  .mini-tag.devotion { background: #f3e8ee; color: #6e2b4b; }
 
   .legend {
     padding: 10px 14px;
@@ -688,6 +752,71 @@
     flex-shrink: 0;
     color: #6b4605;
   }
+  .creche-table {
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+    background: #f2f7f2;
+    border: 1px solid #c3dbc5;
+    border-radius: 6px;
+    padding: 6px 9px;
+    font-size: 0.77rem;
+    color: #1e3b24;
+  }
+  .creche-row {
+    display: flex;
+    gap: 6px;
+    align-items: baseline;
+  }
+  .creche-row strong {
+    width: 162px;
+    min-width: 162px;
+    flex-shrink: 0;
+    color: #214d2a;
+  }
+  .other-table {
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+    background: #f5f4f8;
+    border: 1px solid #d5d1e0;
+    border-radius: 6px;
+    padding: 6px 9px;
+    font-size: 0.77rem;
+    color: #2f2b3a;
+  }
+  .other-row {
+    display: flex;
+    gap: 6px;
+    align-items: baseline;
+  }
+  .other-row strong {
+    width: 162px;
+    min-width: 162px;
+    flex-shrink: 0;
+    color: #463f59;
+  }
+  .section-head {
+    font-size: 0.65rem;
+    font-weight: 700;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    opacity: 0.72;
+    margin-bottom: 2px;
+  }
+  .section-cite {
+    font-size: 0.72rem;
+    color: var(--muted);
+    margin-top: -2px;
+    margin-bottom: 3px;
+    line-height: 1.25;
+  }
+  .row-cite {
+    font-size: 0.72rem;
+    color: var(--muted);
+    line-height: 1.25;
+    margin-top: 1px;
+  }
 
   .optional-note {
     margin-top: 12px;
@@ -745,6 +874,26 @@
     text-align: left;
   }
   .ms-btn:hover { filter: none; border-color: #8c96a4; }
+  select {
+    appearance: none;
+    -webkit-appearance: none;
+    padding-right: 28px !important;
+    background-repeat: no-repeat !important;
+    background-position: right 9px center !important;
+    background-size: 12px 12px !important;
+    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16' fill='none' stroke='%235d6672' stroke-width='1.8' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M4 6l4 4 4-4'/%3E%3C/svg%3E") !important;
+  }
+  .ms-btn::after {
+    content: "";
+    width: 12px;
+    height: 12px;
+    flex-shrink: 0;
+    margin-left: auto;
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: 12px 12px;
+    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16' fill='none' stroke='%235d6672' stroke-width='1.8' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M4 6l4 4 4-4'/%3E%3C/svg%3E");
+  }
   .ms-menu {
     display: none;
     position: absolute;
@@ -920,6 +1069,12 @@
       color: var(--ink);
     }
     .ms-btn:hover { border-color: #5b697d; }
+    select {
+      background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16' fill='none' stroke='%23cbd5e1' stroke-width='1.8' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M4 6l4 4 4-4'/%3E%3C/svg%3E") !important;
+    }
+    .ms-btn::after {
+      background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16' fill='none' stroke='%23cbd5e1' stroke-width='1.8' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M4 6l4 4 4-4'/%3E%3C/svg%3E");
+    }
     .ms-menu { box-shadow: 0 8px 24px rgba(0, 0, 0, 0.45); }
     .ms-menu label:hover { background: #2a3444; }
     .ms-menu label.ms-master { background: #181e27; }
@@ -964,10 +1119,48 @@
     .mini-tag.station { background: #442124; color: #f4a8a8; }
     .mini-tag.eve { background: #3e3116; color: #f2cf7e; }
     .mini-tag.opt { background: #2e244a; color: #cbb6fa; }
+    .mini-tag.devotion { background: #3f2232; color: #ebb8d0; }
     .pill.opt-pill {
       background: #2e244a;
       color: #cbb6fa;
       border-color: #4f3a78;
+    }
+    .pill.devotion-pill {
+      background: #3f2232;
+      color: #ebb8d0;
+      border-color: #6b3853;
+    }
+    .pill.trial-pill {
+      background: #3f3112;
+      color: #fcd34d;
+      border-color: #785819;
+    }
+    .mini-tag.trial {
+      background: #3f3112;
+      color: #fcd34d;
+    }
+    .pill.principal-pill { background: #422c0c; color: #fcd34d; border-color: #b45309; }
+    .pill.lord-pill { background: #10324a; color: #93c5fd; border-color: #2563eb; }
+    .pill.major-pill { background: #123823; color: #86efac; border-color: #16a34a; }
+    .pill.fast-pill { background: #441c1c; color: #fca5a5; border-color: #b91c1c; }
+    .mini-tag.principal { background: #422c0c; color: #fcd34d; }
+    .mini-tag.lord { background: #10324a; color: #93c5fd; }
+    .mini-tag.major { background: #123823; color: #86efac; }
+    .mini-tag.fast { background: #441c1c; color: #fca5a5; }
+    .day-divider::before,
+    .day-divider::after {
+      border-top: 2px solid #ffff00;
+    }
+    .day-divider span {
+      background: #ffff00;
+      color: #0b0e14;
+      border-color: #ffff00;
+      box-shadow: 0 0 8px rgba(255, 255, 0, 0.55);
+    }
+    .devotion-box {
+      background: #221833;
+      border-color: #6b21a8;
+      color: #e9d5ff;
     }
     .season-bounds-box {
       background: #161c24;
@@ -1049,6 +1242,18 @@
       color: #edd7a1;
     }
     .candle-row strong { color: #f5df9f; }
+    .creche-table {
+      background: #17241a;
+      border-color: #2e4d34;
+      color: #cfe8d3;
+    }
+    .creche-row strong { color: #a7d9b0; }
+    .other-table {
+      background: #1e1d26;
+      border-color: #3d394d;
+      color: #d8d4e3;
+    }
+    .other-row strong { color: #c7bfd9; }
     .optional-note {
       background: #1b222c;
       border-left-color: #6c7787;
@@ -1090,7 +1295,6 @@
         <input type="date" id="civilDateInput" min="1900-01-01" max="2100-12-31">
       </label>
       <button id="todayBtn" type="button">Jump to Today</button>
-      <button id="langQuickBtn" type="button" class="secondary">Rite II (Contemporary)</button>
       <button id="toggleSettingsBtn" type="button" class="secondary">Configure Options</button>
     </div>
   </div>
@@ -1135,6 +1339,14 @@
       </select>
     </div>
     <div class="setting-group">
+      <strong>Eucharist Lectionary / Track</strong>
+      <select id="lectionaryMode">
+        <option value="rcl_track1">RCL — Track 1 (Semi-continuous)</option>
+        <option value="rcl_track2">RCL — Track 2 (Thematic)</option>
+        <option value="bcp_1979">1979 BCP Lectionary</option>
+      </select>
+    </div>
+    <div class="setting-group">
       <strong>Optional Celebrations &amp; Commemorations</strong>
       <div class="ms-dropdown" id="optCelebrationsDropdown">
         <button type="button" class="ms-btn" id="optDropBtn">15 of 16 Selected</button>
@@ -1155,9 +1367,11 @@
           <label><input type="checkbox" class="opt-item" value="trial" checked> Trial-Use Commemorations (2024 GC)</label>
           <label><input type="checkbox" class="opt-item" value="requiem" checked> All Faithful Departed (All Souls' Day)</label>
           <div class="ms-divider"></div>
-          <div class="ms-group-label">Optional Fast &amp; Devotion Days</div>
+          <div class="ms-group-label">Days of Optional Observance (1979 BCP, p. 18)</div>
           <label><input type="checkbox" class="opt-item" value="rogation" checked> Rogation Days</label>
           <label><input type="checkbox" class="opt-item" value="ember" checked> Ember Days</label>
+          <label><input type="checkbox" class="opt-item" value="common_saints" checked> Other Commemorations (Common of Saints)</label>
+          <label><input type="checkbox" class="opt-item" value="various_occasions" checked> Various Occasions (BCP pp. 251–260)</label>
           <div class="ms-divider"></div>
           <div class="ms-group-label">Informal Seasons &amp; Celebrations</div>
           <label><input type="checkbox" class="opt-item" value="prelent" checked> Pre-Lent</label>
@@ -1170,6 +1384,25 @@
           <div class="ms-divider"></div>
           <div class="ms-group-label">Invented Seasons</div>
           <label><input type="checkbox" class="opt-item" value="thanksgivingtide"> Thanksgivingtide</label>
+        </div>
+      </div>
+    </div>
+    <div class="setting-group">
+      <strong>Home Altar Traditions</strong>
+      <div class="ms-dropdown" id="homeTraditionsDropdown">
+        <button type="button" class="ms-btn" id="tradDropBtn">All Traditions Included</button>
+        <div class="ms-menu" id="tradDropMenu">
+          <label class="ms-master"><input type="checkbox" class="trad-all" checked> Select All</label>
+          <div class="ms-divider"></div>
+          <label><input type="checkbox" class="trad-item" value="lucernarium" checked> Lucernarium (Lamp &amp; incense)</label>
+          <label><input type="checkbox" class="trad-item" value="votive" checked> Devotional Light</label>
+          <label><input type="checkbox" class="trad-item" value="crucifix_veil" checked> Crucifix Veil (Passiontide)</label>
+          <label><input type="checkbox" class="trad-item" value="palm_cross" checked> Palm Cross / Frond on Crucifix</label>
+          <label><input type="checkbox" class="trad-item" value="advent_wreath" checked> Advent Wreath</label>
+          <label><input type="checkbox" class="trad-item" value="bud_vase" checked> Flowers</label>
+          <label><input type="checkbox" class="trad-item" value="creche" checked> Crèche / Nativity Traditions</label>
+          <label><input type="checkbox" class="trad-item" value="door_chalking" checked> Epiphany Door Chalking</label>
+          <label><input type="checkbox" class="trad-item" value="candlemas_taper" checked> Candlemas Taper (Feb 2)</label>
         </div>
       </div>
     </div>
@@ -1275,7 +1508,7 @@
       <li><strong>D&minus;N through D+N (Multi-Day Context):</strong> Timeline labels measure days relative to the inspected civil date (<strong>D</strong>). Because liturgical celebrations cross midnight, preceding context may appear as <strong>D&minus;1</strong> (e.g., First Vespers, Christmas Eve Mass, or the prior evening's Compline) or <strong>D&minus;N</strong> (such as <strong>D&minus;2</strong> when the Maundy Thursday altar stripping carries across Good Friday to Holy Saturday). Following context appears as <strong>D+1</strong> (next day's Morning Prayer or concluding liturgy) or <strong>D+N</strong> (such as <strong>D+2</strong> when a celebration spans multiple civil dates before ending).</li>
       <li><strong>Morning Prayer, Principal Eucharist &amp; Noonday Prayer:</strong> Fixed feasts and ferias without First Vespers begin at <strong>Morning Prayer</strong> (traditionally called Matins). On Christmas Day, the 1979 BCP separates the three Eucharists (<strong>Christmas I</strong> at night, <strong>Christmas II</strong> at dawn, <strong>Christmas III</strong> in the day) from the Daily Office (Morning Prayer, Noonday Prayer, Evening Prayer, Compline).</li>
       <li><strong>Evening Prayer (Vespers) &amp; Compline:</strong> If the next day does not take precedence, the celebration continues through Evening Prayer (Second Vespers on feasts) and concludes at <strong>Compline</strong>. If the next day outranks the current day, the current celebration ends at Vespers, and a dedicated <strong>Transition</strong> moment vests the altar for the incoming feast.</li>
-      <li><strong>Transition Moments (Including Maundy Thursday Stripping):</strong> Every change in altar cloths, altar candles, Advent wreath, Paschal candle, or office lights appears as its own dedicated <strong>Transition</strong> moment placed strictly between the preceding service and the following service—including the stripping of the altar after the Maundy Thursday Eucharist.</li>
+      <li><strong>Transition Moments (Including Maundy Thursday Stripping):</strong> Every change in altar cloths, oil lamp, daily votive candle, crucifix veil, flowers, and Advent wreath, Paschal candle, or office lights appears as its own dedicated <strong>Transition</strong> moment placed strictly between the preceding service and the following service—including the stripping of the altar after the Maundy Thursday Eucharist.</li>
     </ul>
     <h3>2. Precedence &amp; Transfer Rules</h3>
     <ul>
@@ -1290,7 +1523,21 @@
       <li><strong>Sunday-Outranking Feasts of Our Lord:</strong> Holy Name (Jan 1), Presentation (Feb 2), Transfiguration (Aug 6) — <em>White Base + White (IHS)</em>.</li>
       <li><strong>Fixed Feasts of Our Lord:</strong> Annunciation (Mar 25) &amp; Visitation (May 31) — <em>Marian Blue</em>; Holy Cross Day (Sep 14) — <em>Red (INRI)</em>.</li>
       <li><strong>Fast Days (1979 BCP, p. 17):</strong> Ash Wednesday (<em>Unbleached Linen + Black Trim</em>) and Good Friday (<em>Bare Altar</em> or optional <em>Black</em>).</li>
-      <li><strong>Optional Fast &amp; Devotion Days:</strong> Rogation Days (<em>White Base, no top cloth</em>) and Ember Days (<em>Seasonal Base, no top cloth</em>).</li>
+      <li><strong>Days of Special Devotion (1979 BCP, p. 17):</strong>
+        <ul>
+          <li>Ash Wednesday and the other weekdays of Lent and of Holy Week, except the Feast of the Annunciation.</li>
+          <li>Good Friday and all other Fridays of the year, in commemoration of the Lord's crucifixion, except for Fridays in the Christmas and Easter seasons, and any Feasts of Our Lord which occur on a Friday (e.g., Christmas Day, The Epiphany, Holy Name, Presentation, Annunciation, Visitation, Transfiguration, Holy Cross Day).</li>
+        </ul>
+      </li>
+      <li><strong>Days of Optional Observance (1979 BCP, p. 18):</strong>
+        <ul>
+          <li><em>Commemorations listed in the Calendar</em> (<em>Lesser Feasts and Fasts 2024</em> &amp; 2024 General Convention trial-use commemorations).</li>
+          <li><em>Other Commemorations, using the Common of Saints</em> (e.g., local/patronal commemorations on open weekdays).</li>
+          <li><em>The Ember Days</em> — Wednesdays, Fridays, and Saturdays after the First Sunday in Lent, the Day of Pentecost, Holy Cross Day (Sep 14), and December 13 (<em>Seasonal Base, no top cloth</em>).</li>
+          <li><em>The Rogation Days</em> — Monday, Tuesday, and Wednesday before Ascension Day (<em>White Base, no top cloth</em>).</li>
+          <li><em>Various Occasions</em> (1979 BCP, pp. 251–260) — permitted on open weekdays outside Principal Feasts, Sundays, Holy Days, Ash Wednesday, Holy Week, and Easter Week.</li>
+        </ul>
+      </li>
       <li><strong>Major Feasts &amp; Saints (Dedicated Cloths):</strong>
         <ul>
           <li><em>Apostles &amp; Evangelists:</em> Specific runners for SS. Peter &amp; Paul (<em>Red + White Crossed Keys &amp; Sword</em>) and St. John (<em>White Eagle/Chalice</em>); Martyrs use <em>Red (Martyr's Palm &amp; Crown)</em>; general non-martyr Apostle/Evangelist option uses <em>White + Gold (✶ Twelve-Pointed Star &amp; Cross)</em>.</li>
@@ -1801,6 +2048,22 @@
       </label>
     </div>
   </div>
+  <div class="guide-card">
+    <h2>Bibliography &amp; Abbreviations</h2>
+    <ul>
+      <li><strong>BCP:</strong> <em>The Book of Common Prayer</em> (The Episcopal Church, Standard Book, September 1979; Church Publishing, New York). Cited by page (e.g., <code>BCP p. 17</code>, <code>BCP pp. 137–140</code>).</li>
+      <li><strong>LFF 2024:</strong> <em>Lesser Feasts and Fasts</em>, 2024 edition (The Episcopal Church / Church Publishing, including General Convention 2024 updates and trial-use commemorations).</li>
+      <li><strong>RCL:</strong> <em>Revised Common Lectionary</em> (Consultation on Common Texts, 1992; Episcopal adaptation, Tracks 1 &amp; 2).</li>
+      <li><strong>NRSV:</strong> <em>New Revised Standard Version</em> (National Council of Churches, 1989) for chapter:verse Scripture citations.</li>
+      <li><strong>PH:</strong> Percy Dearmer, <em>The Parson's Handbook</em> (1st ed. 1899; 12th ed. rev. 1932, Oxford University Press) — classic Anglican guide to altar cloths, lights, flowers, veils, and book markers.</li>
+      <li><strong>RN:</strong> E. C. R. Lamburn, <em>Ritual Notes: A Comprehensive Guide to the Rites and Ceremonies of the Book of Common Prayer</em> (11th ed. 1964, W. Knott &amp; Son) — Passiontide veiling, Triduum stripping, Candlemas tapers, and seasonal customs.</li>
+      <li><strong>CE:</strong> Howard E. Galley, <em>The Ceremonies of the Eucharist: A Guide to Celebration</em> (1989, Cowley Publications).</li>
+      <li><strong>OAPBC:</strong> Massey H. Shepherd Jr., <em>The Oxford American Prayer Book Commentary</em> (1950, Oxford University Press).</li>
+      <li><strong>BOS:</strong> <em>The Book of Occasional Services</em> (The Episcopal Church, 2018 ed., Church Publishing) — Concerning the Advent Wreath (<code>BOS p. 18</code>; PDF pp. 20–21), Blessing of a Crèche (<code>BOS p. 32</code>), and Epiphany Blessing of Chalk / Chalking the Door (<code>BOS p. 167</code>).</li>
+      <li><strong>Crèche Tradition:</strong> First attributed to St. Francis of Assisi at Greccio (1223, <em>Fontes Franciscani</em>); Advent journey, innkeeper, postpartum Mary, and Magi stepping traditions drawn from Spanish/Mexican <em>Las Posadas</em>, Italian <em>Presepio</em>, and French <em>Santons</em> customs.</li>
+      <li><strong>BCP Rubrics Index:</strong> Days of Special Devotion (<code>BCP p. 17</code>), Days of Optional Observance (<code>BCP p. 18</code>), Daily Office Lectionary (<code>BCP pp. 934–1001</code>), 30-Day Psalter (<code>BCP pp. 585–808</code>), Special Occasions &amp; Commons (<code>BCP pp. 920–931</code>).</li>
+    </ul>
+  </div>
 </section>
 <div id="fastTooltip" role="tooltip"></div>
 
@@ -1873,6 +2136,8 @@
   function getSettings() {
     const optSet = new Set();
     document.querySelectorAll("#optCelebrationsDropdown .opt-item:checked").forEach(cb => optSet.add(cb.value));
+    const tradSet = new Set();
+    document.querySelectorAll("#homeTraditionsDropdown .trad-item:checked").forEach(cb => tradSet.add(cb.value));
     const pName = (document.getElementById("patronSaintName").value || "").trim();
     const pMonth = Number(document.getElementById("patronSaintMonth").value || 0);
     const pDay = Number(document.getElementById("patronSaintDay").value || 0);
@@ -1884,10 +2149,12 @@
       triduumAltarMode: document.getElementById("triduumAltarMode").value || "bare",
       holySatEveningMode: document.getElementById("holySatEveningMode").value || "separate",
       inventedClothsMode: document.getElementById("inventedClothsMode").value || "on",
+      lectionaryMode: (document.getElementById("lectionaryMode") && document.getElementById("lectionaryMode").value) || "rcl_track1",
       patron: (pName && pMonth >= 1 && pMonth <= 12 && pDay >= 1 && pDay <= 31)
         ? { name: pName, month: pMonth, day: pDay, base: pBase, top: pTop }
         : null,
-      optSet
+      optSet,
+      tradSet
     };
   }
 
@@ -2296,7 +2563,7 @@
 
   function getEucharistReadingForMoment(lectionaryKey, sundayYear, settings) {
     if (!lectionaryKey) return null;
-    const mode = "rcl_track1";
+    const mode = (settings && settings.lectionaryMode) || "rcl_track1";
     if (mode === "bcp_1979") {
       const entry = EUCHARIST_READINGS[lectionaryKey];
       if (!entry) return null;
@@ -2417,7 +2684,7 @@
   }
 
   // =========================================================================
-  // 5. LESSER FEASTS AND FASTS (WITH REUSABLE EMBROIDERED TOP CLOTHS)
+  // 5. LESSER FEASTS AND FASTS 2024 (WITH REUSABLE EMBROIDERED TOP CLOTHS)
   // =========================================================================
   const LESSER_FEASTS = {
     "1-4":  { title: "Elizabeth Ann Seton, Vowed Religious and Educator, 1821", cat: "monastic" },
@@ -2446,6 +2713,7 @@
     "2-6":  { title: "The Martyrs of Japan, 1597", cat: "martyr" },
     "2-8":  { title: "Josephine Margaret Bakhita, Monastic, 1947", cat: "monastic" },
     "2-10": { title: "Scholastica, Monastic, 543", cat: "monastic" },
+    "2-11": { title: "The Consecration of Barbara Clementine Harris, First Woman Bishop in the Anglican Communion, 1989", cat: "bishop" },
     "2-17": { title: "Janani Luwum, Archbishop and Martyr, 1977", cat: "martyr" },
     "2-18": { title: "Martin Luther, Pastor and Reformer, 1546", cat: "witness" },
     "2-20": { title: "Frederick Douglass, Social Reformer, 1895", cat: "witness" },
@@ -2553,6 +2821,7 @@
     "8-12": { title: "Florence Nightingale, Nurse, 1910", cat: "healer" },
     "8-13": { title: "Jeremy Taylor, Bishop, 1667", cat: "bishop" },
     "8-20": { title: "Bernard of Clairvaux, Monastic and Theologian, 1153", cat: "monastic" },
+    "8-26": { title: "Simeon Bachos the Ethiopian Eunuch", cat: "witness" },
     "9-15": { title: "Catherine of Genoa, Mystic and Nurse, 1510", cat: "monastic" },
     "9-20": { title: "John Coleridge Patteson, Bishop, and His Companions, Martyrs, 1871", cat: "martyr" },
     "9-26": { title: "Lancelot Andrewes, Bishop of Winchester, 1626", cat: "bishop" },
@@ -2591,6 +2860,7 @@
     "12-5": { title: "Clement of Alexandria, Priest and Theologian, c. 210", cat: "pastor" },
     "12-6": { title: "Nicholas of Myra, Bishop, c. 342", cat: "bishop" },
     "12-7": { title: "Ambrose of Milan, Bishop and Theologian, 397", cat: "bishop" },
+    "12-11": { title: "Frederick Howden, Jr., Priest and Chaplain of the Armed Forces, 1941", cat: "pastor" },
     "12-13": { title: "Lucy of Syracuse, Martyr, 304", cat: "martyr" },
     "12-14": { title: "John of the Cross, Mystic and Monastic Reformer, 1591", cat: "monastic" },
     "12-20": { title: "Katharina von Bora, Church Reformer, 1552", cat: "witness" },
@@ -3097,7 +3367,7 @@
       if (!entry.primary && !isHolyOrEasterWeek(dt) && dt.getUTCDay() !== 0) {
         const targetSeason = getSeasonForDate(dt, year, easter, prevAdvent1, advent1, null);
         setPrimary(dt, {
-          title: `[Trial Use] ${tf.title}`,
+          title: tf.title,
           rank: RANK.LESSER_FEAST,
           base: tf.base || targetSeason.base,
           top: tf.top || getLesserFeastTopCloth(tf.cat),
@@ -3105,6 +3375,7 @@
           hasSecondVespers: false,
           isLesserFeast: true,
           isOptional: true,
+          isTrial: true,
           optCat: "trial",
           ceremonies: [tf.title]
         });
@@ -3480,6 +3751,62 @@
     return out;
   }
 
+  function getSpecialDevotion(dt, primary, seasonInfo, easter) {
+    const diffE = diffDays(dt, easter);
+    const dow = dt.getUTCDay();
+    const titleStr = String((primary && primary.title) || "");
+    const rank = primary ? primary.rank : RANK.FERIA;
+    const isFeastOfOurLord = (
+      rank === RANK.LORD_SUNDAY_OUTRANK ||
+      rank === RANK.LORD_FIXED ||
+      (rank === RANK.PRINCIPAL && !titleStr.includes("All Saints"))
+    );
+    const isAnnunciation = (rank === RANK.LORD_FIXED && titleStr.includes("Annunciation"));
+    const isAshWed = (diffE === -46);
+    const isGoodFri = (diffE === -2);
+    const isLentOrHolyWeekWeekday = (dow !== 0 && diffE >= -46 && diffE <= -1 && !isAnnunciation);
+    const seasons = (seasonInfo && seasonInfo.seasons) || [];
+    const inChristmasOrEaster = seasons.includes("Christmastide") || seasons.includes("Eastertide");
+    const isFridayDevotion = (dow === 5 && !inChristmasOrEaster && !isFeastOfOurLord);
+    if (!isLentOrHolyWeekWeekday && !isFridayDevotion) return null;
+    const isFastDay = isAshWed || isGoodFri;
+    const reasons = [];
+    if (isLentOrHolyWeekWeekday) {
+      reasons.push(isAshWed ? "Ash Wednesday (Fast Day)" : (isGoodFri ? "Good Friday (Fast Day)" : "Weekday of Lent or Holy Week"));
+    }
+    if (isFridayDevotion && !isGoodFri) {
+      reasons.push("Friday commemoration of the Lord's crucifixion");
+    }
+    return {
+      isFastDay,
+      label: isFastDay ? "Fast Day & Special Devotion" : "Day of Special Devotion",
+      shortTag: isFastDay ? "Fast" : "Devotion",
+      reason: reasons.join("; ") + " (1979 BCP, p. 17)"
+    };
+  }
+
+  function getOptionalObservanceNotes(dt, primary, easter, optSet) {
+    if (!optSet) return [];
+    const dow = dt.getUTCDay();
+    const diffE = diffDays(dt, easter);
+    const rank = primary ? primary.rank : RANK.FERIA;
+    const isOpenWeekday = (
+      dow !== 0 &&
+      rank >= RANK.FAST_DEVOTION &&
+      diffE !== -46 &&
+      !(diffE >= -7 && diffE <= 6)
+    );
+    if (!isOpenWeekday) return [];
+    const notes = [];
+    if (optSet.has("common_saints")) {
+      notes.push("Other Commemorations may be observed using the Common of Saints (1979 BCP, p. 18)");
+    }
+    if (optSet.has("various_occasions")) {
+      notes.push("Various Occasions may be observed (1979 BCP, pp. 18, 251–260)");
+    }
+    return notes;
+  }
+
   function getDayPrimary(dt, settings) {
     const y = dt.getUTCFullYear();
     const map = buildCivilYearObservances(y);
@@ -3519,7 +3846,10 @@
         else if (dE === -56) titleOverride = "Sexagesima Sunday";
         else if (dE === -49) titleOverride = "Quinquagesima Sunday (Last Sunday after the Epiphany)";
       }
-      return { ...e.primary, title: titleOverride, seasonInfo: adjSeason, optional: optList, optCollectKeys, date: dt };
+      const res = { ...e.primary, title: titleOverride, seasonInfo: adjSeason, optional: optList, optCollectKeys, date: dt };
+      res.specialDevotion = getSpecialDevotion(dt, res, adjSeason, easter);
+      res.optionalObservanceNotes = getOptionalObservanceNotes(dt, res, easter, optSet);
+      return res;
     }
 
     const dow = ["Sunday","Monday","Tuesday","Wednesday","Thursday","Friday","Saturday"][dt.getUTCDay()];
@@ -3527,12 +3857,15 @@
     const lundiGrasDt = addDays(easter, -48);
     if (seasonInfo.seasons.includes("Carnival Season") && (toKey(dt) === toKey(lundiGrasDt) || toKey(dt) === toKey(mardiGrasDt))) {
       const mgLabel = dow === "Monday" ? "Lundi Gras" : "Mardi Gras";
-      return {
+      const mgRes = {
         title: `${mgLabel} (${formatSeasonName(seasonInfo.seasons[0], settings)})`,
         rank: RANK.FERIA, base: seasonInfo.base, top: TOP_CLOTHS.MARDI_GRAS,
         hasFirstVespers: false, hasSecondVespers: false,
         seasonInfo, optional: optList, optCollectKeys, date: dt, ceremonies: []
       };
+      mgRes.specialDevotion = getSpecialDevotion(dt, mgRes, seasonInfo, easter);
+      mgRes.optionalObservanceNotes = getOptionalObservanceNotes(dt, mgRes, easter, optSet);
+      return mgRes;
     }
 
     const properLabel = seasonInfo.seasons.find(s => s.startsWith("Proper "));
@@ -3564,12 +3897,15 @@
     } else if (properLabel) {
       feriaTitle = `${dow}, ${properLabel}`;
     }
-    return {
+    const feriaRes = {
       title: feriaTitle,
       rank: RANK.FERIA, base: seasonInfo.base, top: TOP_CLOTHS.NONE,
       hasFirstVespers: false, hasSecondVespers: false,
       seasonInfo, optional: optList, optCollectKeys, date: dt, ceremonies: []
     };
+    feriaRes.specialDevotion = getSpecialDevotion(dt, feriaRes, seasonInfo, easter);
+    feriaRes.optionalObservanceNotes = getOptionalObservanceNotes(dt, feriaRes, easter, optSet);
+    return feriaRes;
   }
 
   function resolveBaseCloth(baseKey, settings) {
@@ -3673,99 +4009,440 @@
     ];
   }
 
-  // Structured Candle Rows: Altar Candles, Sanctuary Lamp, Advent Wreath, Paschal Candle, Special Lights
-  function getAltarCandleCount(obs, phase) {
-    if (obs.isStrippedPhase || obs.isTriduumStation || (obs.isHolySaturday && phase !== "VIGIL")) return 0;
-    if (obs.rank === RANK.PRINCIPAL) return 6;
-    if (obs.rank === RANK.LORD_SUNDAY_OUTRANK || obs.rank === RANK.SUNDAY) return 4;
-    return 2;
+  // Home Altar Appointments & Traditions (filtered by settings.tradSet; all enabled when tradSet is null)
+  const DAILY_DEVOTIONS = {
+    MORNING:  { refs: "Psalm 51:10–12, 15",                      cite: "1979 BCP, p. 137" },
+    NOONDAY:  { refs: "Psalm 113:1–4; Isaiah 26:3 & 30:15",      cite: "1979 BCP, p. 138" },
+    EVENING:  { refs: "2 Corinthians 4:5–6 (Phos hilaron)",      cite: "1979 BCP, p. 139" },
+    COMPLINE: { refs: "Psalm 134; Luke 2:29–32 (Nunc dimittis)", cite: "1979 BCP, p. 140" }
+  };
+
+  const NOONDAY_SCRIPTURE = {
+    refs: "Ps. 119:105–112, 121, 126, 127; Rom. 5:5; 2 Cor. 5:17–18; Mal. 1:11",
+    cite: "1979 BCP, pp. 103–105"
+  };
+
+  const COMPLINE_SCRIPTURE = {
+    refs: "Ps. 4, 31:1–5, 91, 134; Jer. 14:9, 22; Matt. 11:28–30; Heb. 13:20–21; 1 Pet. 5:8–9; Luke 2:29–32",
+    cite: "1979 BCP, pp. 127–131"
+  };
+
+  function getOpeningSentence(dt, obs, isEvening) {
+    const seasonsArr = (obs && obs.seasonInfo && obs.seasonInfo.seasons) || [];
+    const title = String((obs && obs.title) || "");
+    const rank = obs ? obs.rank : 99;
+    // Specific Holy Days & Principal Feasts (1979 BCP, pp. 75–78, 80–81, 115–116)
+    if (title.includes("Thanksgiving Day")) {
+      return { ref: "Ps. 105:1", cite: "1979 BCP, p. 77" };
+    }
+    if (title.includes("All Saints")) {
+      return { ref: "Col. 1:12", cite: "1979 BCP, p. 77" };
+    }
+    if (title.includes("Trinity Sunday")) {
+      return { ref: "Rev. 4:8", cite: isEvening ? "1979 BCP, p. 116" : "1979 BCP, p. 77" };
+    }
+    if (title.includes("Pentecost")) {
+      return isEvening ? { ref: "John 4:23", cite: "1979 BCP, p. 116" } : { ref: "Acts 1:8", cite: "1979 BCP, p. 77" };
+    }
+    if (title.includes("Ascension")) {
+      return { ref: "Heb. 9:24", cite: isEvening ? "1979 BCP, p. 116" : "1979 BCP, p. 77" };
+    }
+    if (title.includes("Easter Day") || (obs && obs.isEasterVigil)) {
+      return { ref: "Ps. 118:24", cite: isEvening ? "1979 BCP, p. 116" : "1979 BCP, p. 77" };
+    }
+    if (title.includes("Good Friday")) {
+      return { ref: "Lam. 1:12", cite: "1979 BCP, p. 76" };
+    }
+    if (title.includes("Annunciation") || title.includes("Visitation") || title.includes("Presentation")) {
+      return { ref: "John 1:14", cite: "1979 BCP, p. 81" };
+    }
+    if (title.includes("Transfiguration") || title.includes("Holy Cross")) {
+      return { ref: "Mal. 1:11", cite: "1979 BCP, p. 75, 80" };
+    }
+    if (rank === RANK.MAJOR_FEAST) {
+      return { ref: "Eph. 2:19", cite: "1979 BCP, p. 77" };
+    }
+    if (obs && obs.isLesserFeast && !title.includes("Holy Innocents")) {
+      return { ref: "Col. 1:12", cite: "1979 BCP, p. 77; LFF 2024" };
+    }
+    if (seasonsArr.includes("Holy Week")) {
+      return { ref: "Isa. 53:6", cite: "1979 BCP, p. 76" };
+    }
+    if (seasonsArr.includes("Advent")) {
+      return isEvening ? { ref: "Mark 13:35–36", cite: "1979 BCP, p. 115" } : { ref: "Isa. 40:3", cite: "1979 BCP, p. 75" };
+    }
+    if (seasonsArr.includes("Christmastide") || (obs && obs.isChristmasEve)) {
+      return { ref: "Luke 2:10–11", cite: isEvening ? "1979 BCP, p. 115" : "1979 BCP, p. 75" };
+    }
+    if (title.includes("Epiphany") || seasonsArr.includes("Epiphanytide")) {
+      return isEvening ? { ref: "Isa. 60:1–3", cite: "1979 BCP, p. 115" } : { ref: "Mal. 1:11", cite: "1979 BCP, p. 75" };
+    }
+    if (seasonsArr.includes("Lent")) {
+      return isEvening ? { ref: "Luke 15:18–19", cite: "1979 BCP, p. 115" } : { ref: "Joel 2:13", cite: "1979 BCP, p. 76" };
+    }
+    if (seasonsArr.includes("Eastertide")) {
+      return isEvening ? { ref: "1 Pet. 1:3", cite: "1979 BCP, p. 116" } : { ref: "Mark 16:6", cite: "1979 BCP, p. 77" };
+    }
+    return isEvening ? { ref: "Ps. 141:2", cite: "1979 BCP, p. 116" } : { ref: "Ps. 122:1", cite: "1979 BCP, p. 78" };
   }
 
-  function getCandleRows(dt, phase, obs) {
+  function getSuggestedCanticle(dt, obs, isEvening) {
+    const seasonsArr = (obs && obs.seasonInfo && obs.seasonInfo.seasons) || [];
+    const dow = dt.getUTCDay();
+    const easter = computeEaster(dt.getUTCFullYear());
+    const diffE = diffDays(dt, easter);
+    if (!isEvening && diffE >= 0 && diffE <= 6) {
+      return { ref: "Pascha Nostrum (1 Cor. 5:7–8; Rom. 6:9–11; 1 Cor. 15:20–22)", cite: "1979 BCP, p. 83" };
+    }
+    const mpMap = [
+      "Benedictus (Luke 1:68–79) or Cantate Domino (Ps. 98)",
+      "Isa. 12:2–6; Benedictus (Luke 1:68–79)",
+      "Song of Three Young Men 29–34; Song of Moses (Exod. 15:1–6, 11–13, 17–18)",
+      "Isa. 42:10–16; Rev. 15:3–4",
+      "Isa. 55:6–11; Song of Three Young Men 29–34",
+      "Isa. 45:15–25; Rev. 15:3–4",
+      "Song of Three Young Men 1–28; Luke 1:46–55"
+    ];
+    const epMap = [
+      "Magnificat (Luke 1:46–55) & Nunc dimittis (Luke 2:29–32)",
+      "Cantate Domino (Ps. 98) & Nunc dimittis (Luke 2:29–32)",
+      "Magnificat (Luke 1:46–55) & Luke 2:29–32",
+      "Song of Three Young Men 1–28 & Nunc dimittis (Luke 2:29–32)",
+      "Isa. 12:2–6 & Nunc dimittis (Luke 2:29–32)",
+      "Isa. 55:6–11 & Nunc dimittis (Luke 2:29–32)",
+      "Magnificat (Luke 1:46–55) & Nunc dimittis (Luke 2:29–32)"
+    ];
+    const inPenit = seasonsArr.includes("Lent") || seasonsArr.includes("Advent");
+    if (!isEvening && inPenit && dow === 0) {
+      return { ref: "Ps. 95 (Venite) & Luke 1:68–79 (Benedictus)", cite: "1979 BCP, p. 144" };
+    }
+    return { ref: isEvening ? epMap[dow] : mpMap[dow], cite: "1979 BCP, p. 144" };
+  }
+
+  function getSpecialOccasionRefs(obs) {
+    const t = String((obs && obs.title) || "");
+    if (/Ember/i.test(t)) return "1979 BCP, pp. 924–926 (Ember Days)";
+    if (/Rogation/i.test(t)) return "1979 BCP, pp. 926–927 (Rogation Days)";
+    if (/Common of/i.test(t)) return "1979 BCP, pp. 920–923 (Common of Saints)";
+    if (/Various Occasions/i.test(t)) return "1979 BCP, pp. 928–931 (Various Occasions)";
+    return null;
+  }
+
+  function getMomentPrincipalVerse(ev) {
+    if (ev.readings && ev.readings.go && ev.readings.go !== "—") return ev.readings.go;
+    if (ev.openingSentence && ev.openingSentence.ref) return ev.openingSentence.ref;
+    if (ev.noondayScripture && ev.noondayScripture.refs) return ev.noondayScripture.refs.split(";")[0].trim();
+    if (ev.complineScripture && ev.complineScripture.refs) return ev.complineScripture.refs.split(";")[0].trim();
+    if (ev.officeReadingsText) return ev.officeReadingsText.split(";")[0].trim();
+    if (ev.psalterText) return ev.psalterText.split(";")[0].trim();
+    if (ev.devotion && ev.devotion.refs) return ev.devotion.refs.split(";")[0].trim();
+    return null;
+  }
+
+  function getPrincipalVerse(ev) {
+    return getMomentPrincipalVerse(ev);
+  }
+
+  const CRECHE_LABELS = new Set(["Crèche", "Setting", "Holy Family", "Figures", "Innkeeper", "Star", "Magi", "Crèche Status"]);
+
+  function getHomeRowSection(label) {
+    if (CRECHE_LABELS.has(label)) return "creche";
+    if (label === "Crucifix" || label === "Flowers" || label === "Door Chalking" || label === "Bible") return "other";
+    return "candles";
+  }
+
+  function splitRowCite(text, explicitCite) {
+    if (explicitCite) return { body: text, cite: explicitCite };
+    const s = String(text || "");
+    const mDash = s.match(/^(.*?)\s+—\s+((?:BCP|BOS|PH|RN|CE|OAPBC|LFF|RCL|NRSV)[^()]*)$/);
+    if (mDash) return { body: mDash[1].trim(), cite: mDash[2].trim() };
+    const mParen = s.match(/^(.*?)\s+\(((?:BCP|BOS|PH|RN|CE|OAPBC|LFF|RCL|NRSV)[^)]*)\)$/);
+    if (mParen) return { body: mParen[1].trim(), cite: mParen[2].trim() };
+    return { body: s, cite: null };
+  }
+
+  function renderHomeSectionBoxes(rows, isDiff, escapeFn) {
+    if (!rows || rows.length === 0) return "";
+    const groups = { candles: [], creche: [], other: [] };
+    for (const r of rows) {
+      groups[getHomeRowSection(r.label)].push(r);
+    }
+    const fmt = (r) => {
+      if (isDiff) {
+        const f = splitRowCite(r.fromText, null);
+        const t = splitRowCite(r.toText, r.cite);
+        const citeHtml = t.cite ? `<div class="row-cite">${escapeFn(t.cite)}</div>` : "";
+        return `<strong>${escapeFn(r.label)}:</strong><span>${escapeFn(f.body)} → <strong style="font-weight:700;">${escapeFn(t.body)}</strong>${citeHtml}</span>`;
+      }
+      const p = splitRowCite(r.text, r.cite);
+      const citeHtml = p.cite ? `<div class="row-cite">${escapeFn(p.cite)}</div>` : "";
+      return `<strong>${escapeFn(r.label)}:</strong><span>${escapeFn(p.body)}${citeHtml}</span>`;
+    };
+    let html = "";
+    if (groups.candles.length > 0) {
+      html += `<div class="candle-table"><div class="section-head">Candles</div>` + groups.candles.map(r => `<div class="candle-row">${fmt(r)}</div>`).join("") + `</div>`;
+    }
+    if (groups.creche.length > 0) {
+      html += `<div class="creche-table"><div class="section-head">Crèche</div><div class="section-cite">BOS p. 32</div>` + groups.creche.map(r => `<div class="creche-row">${fmt(r)}</div>`).join("") + `</div>`;
+    }
+    if (groups.other.length > 0) {
+      html += `<div class="other-table"><div class="section-head">Other</div>` + groups.other.map(r => `<div class="other-row">${fmt(r)}</div>`).join("") + `</div>`;
+    }
+    return html;
+  }
+
+  function getCandleRows(dt, phase, obs, settings) {
+    const tradSet = (settings && settings.tradSet) ? settings.tradSet : null;
+    const hasTrad = (k) => !tradSet || tradSet.has(k);
+
     const y = dt.getUTCFullYear();
+    const m = dt.getUTCMonth() + 1;
+    const d = dt.getUTCDate();
     const easter = computeEaster(y);
     const adv1 = computeAdvent1(y);
     const adv1Prev = computeAdvent1(y - 1);
     const activeAdv1 = dt >= adv1 ? adv1 : (dt < makeDate(y, 1, 6) ? adv1Prev : adv1);
     const diffE = diffDays(dt, easter);
-    const m = dt.getUTCMonth() + 1;
-    const d = dt.getUTCDate();
+    const isTriduumDark = obs.isStrippedPhase || obs.isTriduumStation || (obs.isHolySaturday && phase !== "VIGIL");
+    const seasonsArr = (obs.seasonInfo && obs.seasonInfo.seasons) || [];
+    const inAdvent = seasonsArr.includes("Advent");
+    const inLent = seasonsArr.includes("Lent");
 
     const rows = [];
-    const altarCount = getAltarCandleCount(obs, phase);
-    rows.push({
-      label: "Altar Candles",
-      text: altarCount === 0 ? "0 lit (altar stripped and unlit)" : `${altarCount} lit`
-    });
 
-    // Sanctuary Lamp: ALWAYS lit except Maundy Thursday Stripping -> Easter Vigil New Fire
-    const isTriduumDark = obs.isStrippedPhase || obs.isTriduumStation || (obs.isHolySaturday && phase !== "VIGIL");
-    rows.push({
-      label: "Sanctuary Lamp",
-      text: isTriduumDark
-        ? (diffE === -3
-            ? "Extinguished at Main Altar (lit at Altar of Repose on Maundy Thursday night)"
-            : "Extinguished at Main Altar (Good Friday and Holy Saturday Triduum)")
-        : "Lit continuously"
-    });
+    // 1. Lucernarium (None | Lamp and incense)
+    if (hasTrad("lucernarium")) {
+      const isLucernarium = !isTriduumDark && (phase === "EVENING" || phase === "FIRST_VESPERS" || phase === "VIGIL");
+      rows.push({
+        label: "Lucernarium",
+        text: isLucernarium ? "Lamp and incense (BCP p. 109; PH)" : "None"
+      });
+    }
 
-    // Advent Wreath
-    if (obs.seasonInfo && obs.seasonInfo.seasons && obs.seasonInfo.seasons.includes("Advent")) {
+    // 2. Devotional Light (interchangeable picture sleeve for the day)
+    if (hasTrad("votive")) {
+      const votiveLabel = obs.title ? obs.title : "Day's image";
+      rows.push({
+        label: "Devotional Light",
+        text: isTriduumDark ? "Unlit (removed for Triduum)" : "Lit"
+      });
+    }
+
+    // 3. Crucifix (drape/veil color + palm frond)
+    const showVeil = hasTrad("crucifix_veil");
+    const showPalm = hasTrad("palm_cross");
+    if (showVeil || showPalm) {
+      const parts = [];
+      let crucifixCite = null;
+      if (showVeil) {
+        const inPassiontideVeil = (diffE === -15 && phase === "FIRST_VESPERS") || (diffE >= -14 && diffE < -2) || (diffE === -2 && phase !== "LITURGY" && !obs.isStrippedPhase);
+        if (inPassiontideVeil) {
+          parts.push("Veiled — Purple");
+          crucifixCite = "RN; PH (Passiontide veiling)";
+        } else if (diffE === -2 || (diffE === -1 && phase !== "VIGIL") || obs.isStrippedPhase) {
+          parts.push("Unveiled (bare or removed)");
+          crucifixCite = "RN; PH";
+        } else {
+          parts.push("Unveiled");
+        }
+      }
+      if (showPalm) {
+        const hasPalmFrond = (diffE >= -7) || (diffE === -8 && phase === "FIRST_VESPERS") || (diffE < -46);
+        if (diffE === -46) {
+          parts.push("palm frond burned for Ash Wednesday");
+          crucifixCite = crucifixCite ? `${crucifixCite}; customary practice` : "Customary practice";
+        } else if (hasPalmFrond) {
+          parts.push("palm frond behind crucifix");
+          crucifixCite = crucifixCite ? `${crucifixCite}; customary practice` : "Customary practice";
+        } else {
+          parts.push("no palm frond");
+        }
+      }
+      rows.push({
+        label: "Crucifix",
+        text: parts.join("; "),
+        cite: crucifixCite
+      });
+    }
+
+    // 4. Advent Wreath (seasonal)
+    if (hasTrad("advent_wreath")) {
+      if (inAdvent) {
+        const refDt = (phase === "FIRST_VESPERS") ? addDays(dt, 1) : dt;
+        const wk = Math.min(4, Math.max(1, Math.floor(diffDays(refDt, activeAdv1) / 7) + 1));
+        const colorDesc = wk >= 3 ? `${wk - 1} Blue + 1 Rose` : `${wk} Blue`;
+        const awReadings = {
+          1: "Matt. 24:42, 44",
+          2: "Luke 3:2–3",
+          3: "Luke 3:15–16",
+          4: "Luke 1:39"
+        };
+        const awRef = awReadings[wk] ? `; reading: ${awReadings[wk]}` : "";
+        rows.push({
+          label: "Advent Wreath",
+          text: `${wk} outer candle${wk > 1 ? "s" : ""} lit (${colorDesc})${awRef} — BOS p. 18`
+        });
+      } else if (obs.isChristmasEve) {
+        rows.push({
+          label: "Advent Wreath",
+          text: "All 5 lit (3 Blue + 1 Rose outer candles + white center Christ Candle) — BOS p. 18"
+        });
+      } else if ((obs.startsAtChristmasEveMass && (phase === "CHRISTMAS_I" || phase === "MORNING" || phase === "LITURGY")) || seasonsArr.includes("Christmastide")) {
+        rows.push({
+          label: "Advent Wreath",
+          text: "All 5 lit (all 5 swapped to White — 4 outer + center Christ Candle) — BOS p. 18"
+        });
+      }
+    }
+
+    // 5. Flowers (traditional blooms by feast/season)
+    if (hasTrad("bud_vase")) {
       const refDt = (phase === "FIRST_VESPERS") ? addDays(dt, 1) : dt;
-      const wk = Math.min(4, Math.max(1, Math.floor(diffDays(refDt, activeAdv1) / 7) + 1));
-      const colorDesc = wk >= 3 ? `${wk - 1} Blue + 1 Rose` : `${wk} Blue`;
+      const isAdvent3 = inAdvent && Math.floor(diffDays(refDt, activeAdv1) / 7) + 1 === 3 && refDt.getUTCDay() === 0;
+      const isLent4 = (diffE === -21) || (diffE === -22 && phase === "FIRST_VESPERS");
+      const isFeastException = (inAdvent || inLent) && obs.rank && obs.rank <= RANK.MAJOR_FEAST && obs.rank !== RANK.SUNDAY && obs.rank !== RANK.TRIDUUM && diffE !== -46;
+      const titleStr = String(obs.title || "");
+      const isMarian = obs.top === TOP_CLOTHS.BLUE_MARIAN || titleStr.includes("Annunciation") || titleStr.includes("Visitation") || titleStr.includes("St. Mary the Virgin");
+      const isMartyrOrRed = (obs.top === TOP_CLOTHS.RED_MARTYR || obs.top === TOP_CLOTHS.RED_INRI || obs.top === TOP_CLOTHS.RED_DOVE || obs.top === TOP_CLOTHS.WHITE_PETER_PAUL);
+      const isEastertide = seasonsArr.includes("Eastertide");
+      const isChristmastide = seasonsArr.includes("Christmastide") || obs.isChristmasEve;
+      const isAllSouls = titleStr.includes("All Faithful Departed") || titleStr.includes("All Souls");
+      const isJoseph = titleStr.includes("St. Joseph");
+
+      let flowerText = "Fresh seasonal flowers";
+      if (isTriduumDark) {
+        flowerText = "None (stripped for Triduum)";
+      } else if (isAdvent3 || isLent4) {
+        flowerText = "Pink roses or carnations (Rose Sunday exception)";
+      } else if (isFeastException) {
+        if (isMarian || isJoseph) flowerText = "White lilies (feast day exception)";
+        else if (isMartyrOrRed) flowerText = "Red roses or carnations (feast day exception)";
+        else flowerText = "White lilies or roses (feast day exception)";
+      } else if (inAdvent || inLent) {
+        flowerText = "None — omitted in penitential season (PH; RN)";
+      } else if (isAllSouls) {
+        flowerText = "White lilies or white chrysanthemums";
+      } else if (isEastertide) {
+        flowerText = isMartyrOrRed ? "Red roses or carnations" : "White lilies (Easter lilies)";
+      } else if (isChristmastide) {
+        flowerText = isMartyrOrRed ? "Red roses or poinsettias" : "Poinsettias, white lilies, holly, or evergreens";
+      } else if (isMarian || isJoseph) {
+        flowerText = "White lilies";
+      } else if (isMartyrOrRed) {
+        flowerText = "Red roses or carnations";
+      } else if (obs.rank === RANK.PRINCIPAL) {
+        flowerText = "White lilies, white roses, or gold/yellow blooms";
+      }
       rows.push({
-        label: "Advent Wreath Candles",
-        text: `${wk} outer candle${wk > 1 ? "s" : ""} lit (${colorDesc})`
-      });
-    } else if (obs.isChristmasEve) {
-      rows.push({
-        label: "Advent Wreath Candles",
-        text: "All 5 lit (3 Blue + 1 Rose outer candles + white center Christ Candle)"
-      });
-    } else if ((obs.startsAtChristmasEveMass && (phase === "CHRISTMAS_I" || phase === "MORNING" || phase === "LITURGY")) || (obs.seasonInfo && obs.seasonInfo.seasons && obs.seasonInfo.seasons.includes("Christmastide"))) {
-      rows.push({
-        label: "Advent Wreath Candles",
-        text: "All 5 lit (all 5 swapped to White — 4 outer + center Christ Candle)"
+        label: "Flowers",
+        text: flowerText
       });
     }
 
-    // Paschal Candle
-    if (obs.startsAtEasterVigil || (diffE === -1 && phase === "VIGIL")) {
-      rows.push({
-        label: "Paschal Candle",
-        text: "Blessed & lit from New Fire; congregational tapers lit ('The Light of Christ')"
-      });
-    } else if (diffE === 39 && phase === "LITURGY") {
-      rows.push({
-        label: "Paschal Candle",
-        text: "Lit (customarily extinguished after Ascension Gospel, or kept lit until Pentecost)"
-      });
-    } else if (diffE === 49 && phase === "EVENING") {
-      rows.push({
-        label: "Paschal Candle",
-        text: "Extinguished after Second Vespers of Pentecost"
-      });
-    } else if (diffE >= 0 && diffE <= 49) {
-      rows.push({
-        label: "Paschal Candle",
-        text: "Lit beside the ambo or altar at all services"
-      });
+    // 6. Crèche / Nativity Traditions (Advent through Candlemas, Feb 2)
+    if (hasTrad("creche")) {
+      const pushCreche = (setting, holyFamily, figures, innkeeper, star, magi) => {
+        rows.push({ label: "Setting", text: setting });
+        rows.push({ label: "Holy Family", text: holyFamily });
+        rows.push({ label: "Figures", text: figures });
+        rows.push({ label: "Innkeeper", text: innkeeper });
+        rows.push({ label: "Star", text: star });
+        rows.push({ label: "Magi", text: magi });
+      };
+      if (obs.isChristmasEve && phase === "CHRISTMAS_I") {
+        pushCreche(
+          "Cave & manger",
+          "Add Christ Child; switch Mary from pregnant to postpartum; Joseph present",
+          "Ox & ass, shepherds, and angels present",
+          "At inn door pointing to cave",
+          "Shining overhead",
+          "Approaching"
+        );
+      } else if (obs.isChristmasEve && phase !== "CHRISTMAS_I") {
+        pushCreche(
+          "Cave & empty manger",
+          "Mary pregnant (Virgen de la Esperanza), Joseph present",
+          "Ox & ass (no shepherds or angels yet)",
+          "Turning them away (no room in the inn; pointing to cave)",
+          "Not placed yet",
+          "Starting journey"
+        );
+      } else if (inAdvent) {
+        const xmasEveDt = makeDate(y, 12, 24);
+        const daysToEve = Math.max(0, diffDays(xmasEveDt, dt));
+        const totalAdvDays = Math.max(1, diffDays(xmasEveDt, activeAdv1));
+        pushCreche(
+          "Road to Bethlehem (cave & empty manger awaiting arrival)",
+          `Mary pregnant (Virgen de la Esperanza) & Joseph journeying to Bethlehem (${daysToEve} remaining of ${totalAdvDays} days to Christmas Eve)`,
+          "Ox & ass (no shepherds or angels yet)",
+          "Not placed yet",
+          "Not placed yet",
+          (m === 12 && d >= 17) ? "Starting journey (O Antiphons)" : "Not placed yet"
+        );
+      } else if (m === 12 && (d === 25 || d === 26)) {
+        pushCreche(
+          "Cave & manger",
+          "Christ Child, Mary postpartum, Joseph present",
+          "Ox & ass, shepherds, and angels present",
+          "Pointing to cave",
+          "Shining overhead",
+          "Approaching"
+        );
+      } else if ((m === 12 && d >= 27) || (m === 1 && d <= 5)) {
+        const epiphDt = makeDate(m === 12 ? y + 1 : y, 1, 6);
+        const magiStartDt = makeDate(m === 12 ? y : y - 1, 12, 17);
+        const totalMagiDays = Math.max(1, diffDays(epiphDt, magiStartDt));
+        const daysToEpiph = diffDays(epiphDt, dt);
+        pushCreche(
+          "Cave & manger",
+          "Christ Child, Mary postpartum, Joseph present",
+          "Ox & ass, shepherds, and angels present",
+          "Pointing to cave",
+          "Shining overhead",
+          `Step closer (${daysToEpiph} remaining of ${totalMagiDays} days to Epiphany)`
+        );
+      } else if (m === 1 && d === 6) {
+        pushCreche(
+          "House (Matt. 2:11)",
+          "Christ Child, Mary postpartum, Joseph present",
+          "Ox & ass, shepherds, and angels present",
+          "Omitted (house setting)",
+          "Directly over house",
+          "Arrived with gold, frankincense, and myrrh"
+        );
+      } else if ((m === 1 && d >= 7) || (m === 2 && d < 2) || (m === 2 && d === 2 && phase !== "EVENING" && phase !== "COMPLINE")) {
+        pushCreche(
+          "House",
+          "Christ Child, Mary postpartum, Joseph present",
+          "Ox & ass, shepherds, and angels present",
+          "Omitted (house setting)",
+          "Directly over house",
+          "In place (displayed until Candlemas, Feb 2)"
+        );
+      } else if (m === 2 && d === 2 && (phase === "EVENING" || phase === "COMPLINE")) {
+        rows.push({ label: "Crèche Status", text: "Put away crèche after Candlemas — BOS p. 32" });
+      }
     }
 
-    // Special Lights
-    if ((m === 2 && d === 2 && phase !== "FIRST_VESPERS") || (m === 2 && d === 1 && phase === "FIRST_VESPERS")) {
-      rows.push({ label: "Candlemas Lights", text: "Beeswax candles blessed & lit for Procession and Eucharist" });
-    } else if (phase === "TENEBRAE") {
-      rows.push({ label: "Tenebrae Hearse", text: "15 candles progressively extinguished; Christ candle hidden & returned" });
-    } else if ((m === 11 && d === 1) || (m === 11 && d === 2)) {
-      rows.push({ label: "Memorial Candles", text: "Votive candles lit for the faithful departed" });
+    // 7. Epiphany Door Chalking
+    if (hasTrad("door_chalking")) {
+      const yy = String(y).slice(-2);
+      const yyNext = String(y + 1).slice(-2);
+      if (m === 1 && d === 5 && phase === "FIRST_VESPERS") {
+        rows.push({ label: "Door Chalking", text: `Prepare chalk: 20 + C + M + B + ${yy} (Christus mansionem benedicat) — BOS p. 167` });
+      } else if (m === 1 && d === 6) {
+        rows.push({ label: "Door Chalking", text: `Chalk lintel: 20 + C + M + B + ${yy} (Christus mansionem benedicat) — BOS p. 167` });
+      } else if (m === 1 && d >= 7 && d <= 13) {
+        rows.push({ label: "Door Chalking", text: `Inscribed: 20 + C + M + B + ${yy} — BOS p. 167` });
+      }
     }
 
-    rows.push({
-      label: "Office Lights",
-      text: (phase === "EVENING" || phase === "FIRST_VESPERS") ? "Evening Lucernarium (Phos Hilaron)" : "None"
-    });
+    // 8. Candlemas Taper (Presentation of Our Lord, Feb 2)
+    if (hasTrad("candlemas_taper")) {
+      if ((m === 2 && d === 1 && phase === "FIRST_VESPERS") || (m === 2 && d === 2)) {
+        rows.push({ label: "Candlemas Taper", text: "Blessed & lit beeswax taper — keep for home feasts & prayer (RN)" });
+      }
+    }
 
     return rows;
   }
@@ -3786,19 +4463,17 @@
       const cB = resolveTraditionalColor(obsB, settings);
       if (cA.name !== cB.name) return true;
     }
-    return getAltarCandleCount(obsA, phaseA) !== getAltarCandleCount(obsB, phaseB);
+    return false;
   }
 
   function describeAltarSetup(obs, phase, settings) {
-    const count = getAltarCandleCount(obs, phase);
-    const candleStr = count === 0 ? "0 altar candles (bare)" : `${count} altar candles`;
     if (settings.inventedClothsMode !== "off") {
       const b = resolveBaseCloth(obs.base, settings);
       const t = obs.top || TOP_CLOTHS.NONE;
       const topStr = t.colorName === "None (Base Cloth Only)" ? "no top cloth" : `${t.colorName} (${t.emblemLabel})`;
-      return `${b.name} + ${topStr}, ${candleStr}`;
+      return `${b.name} + ${topStr}`;
     }
-    return `${resolveTraditionalColor(obs, settings).name}, ${candleStr}`;
+    return `${resolveTraditionalColor(obs, settings).name}`;
   }
 
   function computeAltarDiff(obsA, phaseA, dtA, obsB, phaseB, dtB, settings) {
@@ -3823,8 +4498,8 @@
       }
     }
 
-    const rowsA = getCandleRows(dtA, phaseA, obsA);
-    const rowsB = getCandleRows(dtB, phaseB, obsB);
+    const rowsA = getCandleRows(dtA, phaseA, obsA, settings);
+    const rowsB = getCandleRows(dtB, phaseB, obsB, settings);
     const mapA = new Map(rowsA.map(r => [r.label, r]));
     const mapB = new Map(rowsB.map(r => [r.label, r]));
     const orderedLabels = [...rowsB.map(r => r.label)];
@@ -3874,13 +4549,15 @@
           order: 5,
           dateStr: formatShortDate(startDt),
           badges: [{ text: "Compline", cls: "office" }, { text: "End of Celebration", cls: "end-b" }],
+          complineScripture: COMPLINE_SCRIPTURE,
+          devotion: DAILY_DEVOTIONS.COMPLINE,
           isOutside: true,
           seasons: prevDayObs.seasonInfo.seasons || [],
           title: displayTitle(prevDayObs, settings),
           base: resolveBaseCloth(prevDayObs.base, settings),
           top: prevDayObs.top || TOP_CLOTHS.NONE,
           tradColor: resolveTraditionalColor(prevDayObs, settings),
-          candles: getCandleRows(startDt, "COMPLINE", prevDayObs)
+          candles: getCandleRows(startDt, "COMPLINE", prevDayObs, settings)
         });
         const xmasI = getEucharistReadingForMoment("CHRISTMAS_I", cycles.sundayYear, settings);
         const xmasDiff = computeAltarDiff(prevDayObs, "COMPLINE", startDt, startObs, "CHRISTMAS_I", startDt, settings);
@@ -3904,7 +4581,7 @@
           readings: xmasI ? xmasI.readings : EUCHARIST_READINGS.CHRISTMAS_I.ALL,
           readingsLabel: `Christmas I — Christmas Eve Mass (${xmasI ? xmasI.label : "Cycle " + cycles.sundayYear})`,
           readingsCite: xmasI ? xmasI.cite : EUCHARIST_READINGS.CHRISTMAS_I.cite,
-          candles: getCandleRows(startDt, "CHRISTMAS_I", startObs)
+          candles: getCandleRows(startDt, "CHRISTMAS_I", startObs, settings)
         });
       } else {
         const startPhase = startMoment === "EASTER_VIGIL_NEW_FIRE"
@@ -3945,7 +4622,10 @@
           tradColor: resolveTraditionalColor(startObs, settings),
           transitionDiff: inlineDiff,
           transitionTiming: transLabel,
-          candles: getCandleRows(startDt, startPhase, startObs),
+          openingSentence: getOpeningSentence(startDt, startObs, true),
+          canticle: getSuggestedCanticle(startDt, startObs, true),
+          devotion: DAILY_DEVOTIONS.EVENING,
+          candles: getCandleRows(startDt, startPhase, startObs, settings),
           note: startMoment === "MAUNDY_STRIPPING" ? "Altar stripped bare (or vested in plain black, if configured)." : null
         });
       }
@@ -3982,7 +4662,9 @@
             base: resolveBaseCloth(prevLastObs.base, settings),
             top: prevLastObs.top || TOP_CLOTHS.NONE,
             tradColor: resolveTraditionalColor(prevLastObs, settings),
-            candles: getCandleRows(prevDt, "COMPLINE", prevLastObs)
+            complineScripture: COMPLINE_SCRIPTURE,
+            devotion: DAILY_DEVOTIONS.COMPLINE,
+            candles: getCandleRows(prevDt, "COMPLINE", prevLastObs, settings)
           });
           if (altarStateChanged(prevLastObs, obs, "COMPLINE", "MORNING", dt, settings)) {
             const diffObj = computeAltarDiff(prevLastObs, "COMPLINE", prevDt, obs, "MORNING", dt, settings);
@@ -4007,7 +4689,19 @@
           base, top, tradColor,
           transitionDiff: mpDiff,
           transitionTiming: mpDiff ? "Setup (After D−1 Compline → Before Morning Prayer)" : null,
-          candles: getCandleRows(dt, "MORNING", obs)
+          psalterText: (PSALTER_30[dt.getUTCDate()] || {}).mp || null,
+          proper: obs.proper || (obs.seasonInfo && obs.seasonInfo.proper) || null,
+          openingSentence: getOpeningSentence(dt, obs, false),
+          canticle: getSuggestedCanticle(dt, obs, false),
+          officeYear: cycles.dailyYear,
+          specialOccasionCite: getSpecialOccasionRefs(obs),
+          devotion: DAILY_DEVOTIONS.MORNING,
+          readings: (euchInfo && euchInfo.readings) ? euchInfo.readings : null,
+          readingsLabel: (euchInfo && euchInfo.label) ? euchInfo.label : null,
+          readingsCite: (euchInfo && euchInfo.cite) ? euchInfo.cite : null,
+          officeReadingsText: obs.officeReadings ? (obs.officeReadings[cycles.dailyYear] || obs.officeReadings.ALL || null) : null,
+          officeReadingsCite: obs.officeReadings ? (obs.officeReadings.cite || null) : null,
+          candles: getCandleRows(dt, "MORNING", obs, settings)
         });
 
         // Christmas II — Dawn Eucharist & Christmas III — Principal Eucharist on Christmas Day
@@ -4025,7 +4719,7 @@
             readings: xmasII ? xmasII.readings : null,
             readingsLabel: xmasII ? xmasII.label : "Christmas II — Early Service",
             readingsCite: xmasII ? xmasII.cite : "1979 BCP Lectionary, p. 889",
-            candles: getCandleRows(dt, "LITURGY", obs)
+            candles: getCandleRows(dt, "LITURGY", obs, settings)
           });
           const xmasIII = getEucharistReadingForMoment("CHRISTMAS_III", cycles.sundayYear, settings);
           events.push({
@@ -4040,7 +4734,7 @@
             readings: xmasIII ? xmasIII.readings : null,
             readingsLabel: xmasIII ? xmasIII.label : "Christmas III — Principal Service",
             readingsCite: xmasIII ? xmasIII.cite : "1979 BCP Lectionary, p. 892",
-            candles: getCandleRows(dt, "LITURGY", obs)
+            candles: getCandleRows(dt, "LITURGY", obs, settings)
           });
         }
 
@@ -4056,7 +4750,7 @@
             readings: { ot: "—", ps: "Psalm 118:1-2, 19-29", ep: "—", go: "Luke 19:28-40 (or Matt. 21:1-11; Mark 11:1-11)" },
             readingsLabel: "Liturgy of the Palms",
             readingsCite: "1979 BCP Palm Sunday, pp. 270–272",
-            candles: getCandleRows(dt, "LITURGY", obs)
+            candles: getCandleRows(dt, "LITURGY", obs, settings)
           });
         }
 
@@ -4072,7 +4766,7 @@
             readings: { ot: "Job 14:1-14 or Lam. 3:1-9, 19-24", ps: "Psalm 130 or 31:1-5", ep: "1 Peter 4:1-8", go: "Matthew 27:57-66 or John 19:38-42" },
             readingsLabel: "Holy Saturday",
             readingsCite: "1979 BCP Holy Saturday, p. 283",
-            candles: getCandleRows(dt, "LITURGY", obs)
+            candles: getCandleRows(dt, "LITURGY", obs, settings)
           });
         }
 
@@ -4088,7 +4782,7 @@
             readings: euch,
             readingsLabel: "Good Friday Liturgy",
             readingsCite: "1979 BCP Good Friday, pp. 276–282",
-            candles: getCandleRows(dt, "LITURGY", obs)
+            candles: getCandleRows(dt, "LITURGY", obs, settings)
           });
           events.push({
             dayRel: "D",
@@ -4098,7 +4792,7 @@
             seasons: sList,
             title: "The Way of the Cross (Stations)",
             base, top, tradColor,
-            candles: getCandleRows(dt, "LITURGY", obs)
+            candles: getCandleRows(dt, "LITURGY", obs, settings)
           });
           events.push({
             dayRel: "D",
@@ -4108,7 +4802,7 @@
             seasons: sList,
             title: "Tenebrae (Service of Shadows)",
             base, top, tradColor,
-            candles: getCandleRows(dt, "TENEBRAE", obs)
+            candles: getCandleRows(dt, "TENEBRAE", obs, settings)
           });
         } else if (obs.isMaundyThursday) {
           events.push({
@@ -4123,7 +4817,7 @@
             readings: euch,
             readingsLabel: euchInfo ? euchInfo.label : "Maundy Thursday",
             readingsCite: "1979 BCP Maundy Thursday, pp. 274–275",
-            candles: getCandleRows(dt, "LITURGY", obs)
+            candles: getCandleRows(dt, "LITURGY", obs, settings)
           });
         } else {
           const isCandlemas = dt.getUTCMonth() === 1 && dt.getUTCDate() === 2;
@@ -4151,7 +4845,7 @@
               readings: euch,
               readingsLabel: euchInfo ? euchInfo.label : null,
               readingsCite: euchInfo ? euchInfo.cite : null,
-              candles: getCandleRows(dt, "LITURGY", obs)
+              candles: getCandleRows(dt, "LITURGY", obs, settings)
             });
           }
         }
@@ -4161,10 +4855,13 @@
           order: 200,
           dateStr: formatShortDate(dt),
           badges: [{ text: "Noonday Prayer", cls: "office" }],
+          proper: obs.proper || (obs.seasonInfo && obs.seasonInfo.proper) || null,
+          noondayScripture: NOONDAY_SCRIPTURE,
+          devotion: DAILY_DEVOTIONS.NOONDAY,
           seasons: sList,
           title: displayTitle(obs, settings),
           base, top, tradColor,
-          candles: getCandleRows(dt, "NOONDAY", obs)
+          candles: getCandleRows(dt, "NOONDAY", obs, settings)
         });
 
         if (slices.length === 1 || (obs.isHolySaturday && settings.holySatEveningMode !== "replaced")) {
@@ -4179,7 +4876,16 @@
             seasons: sList,
             title: epTitle,
             base, top, tradColor,
-            candles: getCandleRows(dt, "EVENING", obs)
+            psalterText: (PSALTER_30[dt.getUTCDate()] || {}).ep || null,
+            proper: obs.proper || (obs.seasonInfo && obs.seasonInfo.proper) || null,
+            openingSentence: getOpeningSentence(dt, obs, true),
+            canticle: getSuggestedCanticle(dt, obs, true),
+            officeYear: cycles.dailyYear,
+            specialOccasionCite: getSpecialOccasionRefs(obs),
+            devotion: DAILY_DEVOTIONS.EVENING,
+          officeReadingsText: obs.officeReadings ? (obs.officeReadings[cycles.dailyYear] || obs.officeReadings.ALL || null) : null,
+          officeReadingsCite: obs.officeReadings ? (obs.officeReadings.cite || null) : null,
+          candles: getCandleRows(dt, "EVENING", obs, settings)
           });
         }
 
@@ -4193,10 +4899,13 @@
             order: 400,
             dateStr: formatShortDate(dt),
             badges: compBadges,
+            proper: obs.proper || (obs.seasonInfo && obs.seasonInfo.proper) || null,
+            complineScripture: COMPLINE_SCRIPTURE,
+            devotion: DAILY_DEVOTIONS.COMPLINE,
             seasons: sList,
             title: displayTitle(obs, settings),
             base, top, tradColor,
-            candles: getCandleRows(dt, "COMPLINE", obs)
+            candles: getCandleRows(dt, "COMPLINE", obs, settings)
           });
         }
       } else {
@@ -4229,8 +4938,7 @@
             title: "Stripping of the Altar (Psalm 22)",
             base, top, tradColor,
             transitionDiff: stripDiff,
-            candles: getCandleRows(dt, "STRIPPING", obs),
-            note: "Remove White Base Cloth & IHS Top Cloth; leave mensa bare (or black if configured)."
+            candles: getCandleRows(dt, "STRIPPING", obs, settings)
           });
         } else if (obs.startsAtEasterVigil) {
           const vigilDiff = computeAltarDiff(prevObs, settings.holySatEveningMode === "replaced" ? "NOONDAY" : "EVENING", dt, obs, "VIGIL", dt, settings);
@@ -4248,7 +4956,7 @@
             base, top, tradColor,
             transitionDiff: hasVigilDiff ? vigilDiff : null,
             transitionTiming: settings.holySatEveningMode === "replaced" ? "Setup (Replaces Evening Prayer → Before Easter Vigil)" : "Setup (After Evening Prayer → Before Easter Vigil)",
-            candles: getCandleRows(dt, "VIGIL", obs)
+            candles: getCandleRows(dt, "VIGIL", obs, settings)
           });
         } else {
           const transitionPhase = obs.isChristmasEve ? "EVENING" : "FIRST_VESPERS";
@@ -4275,7 +4983,7 @@
             base, top, tradColor,
             transitionDiff: hasEpDiff ? epDiff : null,
             transitionTiming: hasEpDiff ? `Setup (After Noonday Prayer → Before Evening Prayer: ${prevTitle} → ${nextTitle})` : null,
-            candles: getCandleRows(dt, transitionPhase, obs),
+            candles: getCandleRows(dt, transitionPhase, obs, settings),
             note: specialNote
           });
 
@@ -4290,7 +4998,7 @@
             seasons: sList,
             title: nextTitle,
             base, top, tradColor,
-            candles: getCandleRows(dt, "COMPLINE", obs)
+            candles: getCandleRows(dt, "COMPLINE", obs, settings)
           });
 
           if (obs.isChristmasEve) {
@@ -4316,7 +5024,7 @@
               readings: xmasI ? xmasI.readings : EUCHARIST_READINGS.CHRISTMAS_I.ALL,
               readingsLabel: `Christmas I — Christmas Eve Mass (${xmasI ? xmasI.label : "Cycle " + cycles.sundayYear})`,
               readingsCite: xmasI ? xmasI.cite : EUCHARIST_READINGS.CHRISTMAS_I.cite,
-              candles: getCandleRows(dt, "CHRISTMAS_I", xmasObs)
+              candles: getCandleRows(dt, "CHRISTMAS_I", xmasObs, settings)
             });
           }
         }
@@ -4351,7 +5059,7 @@
         base: resolveBaseCloth(endObs.base, settings),
         top: endObs.top || TOP_CLOTHS.NONE,
         tradColor: resolveTraditionalColor(endObs, settings),
-        candles: getCandleRows(lastSlice.trueEnd.date, endMoment === "COMPLINE" ? "COMPLINE" : "EVENING", endObs)
+        candles: getCandleRows(lastSlice.trueEnd.date, endMoment === "COMPLINE" ? "COMPLINE" : "EVENING", endObs, settings)
       });
     } else {
       const nextDt = addDays(dt, 1);
@@ -4381,7 +5089,7 @@
         top: nextFirstObs.top || TOP_CLOTHS.NONE,
         tradColor: resolveTraditionalColor(nextFirstObs, settings),
         transitionDiff: nextMpDiff,
-        candles: getCandleRows(nextDt, "MORNING", nextFirstObs)
+        candles: getCandleRows(nextDt, "MORNING", nextFirstObs, settings)
       });
     }
 
@@ -4393,84 +5101,15 @@
       return (a.order ?? 0) - (b.order ?? 0);
     });
 
-    const expandedEvents = [];
     for (let i = 0; i < events.length; i++) {
       const ev = events[i];
       if (!ev.isTransition) {
         ev.badges = (ev.badges || []).filter(b => b.cls !== "swap");
         ev.transitionDiff = null;
       }
-      if (i > 0) {
-        const prevEv = events[i - 1];
-        if (!ev.isTransition && !prevEv.isTransition) {
-          const diffCloths = [];
-          if (settings.inventedClothsMode !== "off") {
-            if (prevEv.base && ev.base && prevEv.base.name !== ev.base.name) {
-              diffCloths.push({ kind: "base", label: "Base Cloth", fromName: prevEv.base.name, toName: ev.base.name, toObj: ev.base });
-            }
-            const tA = prevEv.top || TOP_CLOTHS.NONE;
-            const tB = ev.top || TOP_CLOTHS.NONE;
-            if (tA.colorName !== tB.colorName || tA.emblem !== tB.emblem) {
-              const fmtTop = t => t.colorName === "None (Base Cloth Only)" ? t.colorName : `${t.colorName} — ${t.emblemLabel}`;
-              diffCloths.push({ kind: "top", label: "Top Cloth", fromName: fmtTop(tA), toName: fmtTop(tB), toObj: tB });
-            }
-          } else if (prevEv.tradColor && ev.tradColor && prevEv.tradColor.name !== ev.tradColor.name) {
-            diffCloths.push({ kind: "trad", label: "Altar Color", fromName: prevEv.tradColor.name, toName: ev.tradColor.name, toObj: ev.tradColor });
-          }
-
-          const rowsA = prevEv.candles || [];
-          const rowsB = ev.candles || [];
-          const mapA = new Map(rowsA.map(r => [r.label, r]));
-          const mapB = new Map(rowsB.map(r => [r.label, r]));
-          const orderedLabels = [...rowsB.map(r => r.label)];
-          for (const r of rowsA) {
-            if (!mapB.has(r.label)) orderedLabels.push(r.label);
-          }
-          const diffCandles = [];
-          for (const label of orderedLabels) {
-            const rA = mapA.get(label);
-            const rB = mapB.get(label);
-            if (rA && rB) {
-              if (rA.text !== rB.text) diffCandles.push({ label, text: `${rA.text} → ${rB.text}`, fromText: rA.text, toText: rB.text });
-            } else if (!rA && rB) {
-              diffCandles.push({ label, text: `None → ${rB.text}`, fromText: "None", toText: rB.text });
-            } else if (rA && !rB) {
-              diffCandles.push({ label, text: `${rA.text} → None`, fromText: rA.text, toText: "None" });
-            }
-          }
-
-          if (diffCloths.length > 0 || diffCandles.length > 0) {
-            const prevBadge = (prevEv.badges || []).find(b => b.cls === "office" || b.cls === "liturgy" || b.cls === "strip")?.text || prevEv.title;
-            const nextBadge = (ev.badges || []).find(b => b.cls === "office" || b.cls === "liturgy" || b.cls === "strip")?.text || ev.title;
-            const sharedSeasons = (prevEv.seasons || []).filter((s, idx) => (ev.seasons || [])[idx] === s);
-            const isEveningToLater = prevBadge === "Evening Prayer";
-            const timingStr = isEveningToLater
-              ? `After ${prevEv.dayRel} ${prevBadge}`
-              : `Before ${ev.dayRel} ${nextBadge}`;
-            expandedEvents.push({
-              dayRel: isEveningToLater ? prevEv.dayRel : ev.dayRel,
-              dateStr: isEveningToLater ? prevEv.dateStr : ev.dateStr,
-              momentLabel: timingStr,
-              badges: [{ text: "Transition", cls: "swap" }],
-              isTransition: true,
-              isOutside: prevEv.isOutside && ev.isOutside,
-              seasons: sharedSeasons.length > 0 ? sharedSeasons : (ev.seasons || []),
-              title: isEveningToLater
-                ? `After ${prevBadge} → Before ${nextBadge}`
-                : `Before ${nextBadge} (after ${prevBadge})`,
-              base: ev.base,
-              top: ev.top,
-              tradColor: ev.tradColor,
-              transitionDiff: { diffCloths, diffCandles },
-              candles: []
-            });
-          }
-        }
-      }
-      expandedEvents.push(ev);
     }
 
-    return expandedEvents;
+    return events;
   }
 
   // =========================================================================
@@ -4526,11 +5165,6 @@
       state.selectedKey = toKey(todayDt);
       state.viewYear = todayDt.getUTCFullYear();
       state.viewMonth = todayDt.getUTCMonth() + 1;
-      renderAll();
-    });
-    document.getElementById("langQuickBtn").addEventListener("click", () => {
-      const sel = document.getElementById("languageMode");
-      sel.value = sel.value === "contemporary" ? "traditional" : "contemporary";
       renderAll();
     });
     document.getElementById("toggleSettingsBtn").addEventListener("click", () => {
@@ -4599,12 +5233,13 @@
     }
 
     setupMultiDropdown("optCelebrationsDropdown", "optDropBtn", "optDropMenu", "opt-all", "opt-item", "All Optional Included", "No Optional Selected");
+    setupMultiDropdown("homeTraditionsDropdown", "tradDropBtn", "tradDropMenu", "trad-all", "trad-item", "All Traditions Included", "No Traditions Selected");
 
     document.addEventListener("click", () => {
       document.querySelectorAll(".ms-menu.open").forEach(m => m.classList.remove("open"));
     });
 
-    ["languageMode","officeCycleMode","triduumAltarMode","holySatEveningMode","inventedClothsMode","patronSaintMonth","patronSaintDay","patronSaintBase","patronSaintTop"].forEach(id => {
+    ["languageMode","officeCycleMode","triduumAltarMode","holySatEveningMode","inventedClothsMode","lectionaryMode","patronSaintMonth","patronSaintDay","patronSaintBase","patronSaintTop"].forEach(id => {
       document.getElementById(id).addEventListener("change", renderAll);
     });
     document.getElementById("patronSaintName").addEventListener("input", renderAll);
@@ -4662,10 +5297,6 @@
       activePatronObj = settings.patron || null;
       yearCache.clear();
     }
-    const isTrad = settings.language === "traditional";
-    const langBtn = document.getElementById("langQuickBtn");
-    langBtn.textContent = isTrad ? "Rite I (Traditional)" : "Rite II (Contemporary)";
-    langBtn.classList.toggle("active-lang", isTrad);
 
     document.getElementById("monthSelect").value = String(state.viewMonth);
     document.getElementById("yearInput").value = String(state.viewYear);
@@ -4775,8 +5406,14 @@
         tagsHtml += `<span class="mini-tag ${tagClass}">${tagText}</span>`;
       }
       if (obs.isOptional || obs.isLesserFeast) tagsHtml += `<span class="mini-tag opt">Optional</span>`;
+      if (obs.rank === RANK.PRINCIPAL) tagsHtml += `<span class="mini-tag principal">Principal</span>`;
+      else if (obs.rank === RANK.LORD_SUNDAY_OUTRANK || obs.rank === RANK.LORD_FIXED) tagsHtml += `<span class="mini-tag lord">Lord</span>`;
+      else if (obs.rank === RANK.MAJOR_FEAST) tagsHtml += `<span class="mini-tag major">Major</span>`;
+      if (String(obs.title || "").includes("Ash Wednesday") || String(obs.title || "").includes("Good Friday")) tagsHtml += `<span class="mini-tag fast">Fast</span>`;
+      if (obs.isTrial) tagsHtml += `<span class="mini-tag trial">Trial</span>`;
       if (obs.transferNote) tagsHtml += `<span class="mini-tag" title="${escapeHtml(obs.transferNote)}">Transferred In</span>`;
       const calDayData = getDayPrimary(dt, settings);
+      if (calDayData.specialDevotion) tagsHtml += `<span class="mini-tag devotion" title="${escapeHtml(calDayData.specialDevotion.reason)}">${escapeHtml(calDayData.specialDevotion.shortTag)}</span>`;
       if (calDayData.optional && calDayData.optional.some(o => typeof o === "object" ? (o.text || "").includes("Transferred from") : String(o).includes("Transferred from"))) tagsHtml += `<span class="mini-tag">Transfer Out</span>`;
 
       cell.innerHTML = `
@@ -4828,12 +5465,27 @@
     const useInvented = settings.inventedClothsMode !== "off";
 
     document.getElementById("inspectorDateTitle").textContent = formatPrettyDate(dt);
+    const getObsPillsHtml = (obsObj) => {
+      if (!obsObj) return "";
+      const p = [];
+      const t = String(obsObj.title || "");
+      const isFastDay = (t.includes("Ash Wednesday") || t.includes("Good Friday") || (obsObj.specialDevotion && /fast/i.test(obsObj.specialDevotion.label || "")));
+      if (obsObj.rank === RANK.PRINCIPAL) p.push(`<span class="pill principal-pill">Principal Feast</span>`);
+      else if (obsObj.rank === RANK.LORD_SUNDAY_OUTRANK || obsObj.rank === RANK.LORD_FIXED) p.push(`<span class="pill lord-pill">Feast of Our Lord</span>`);
+      else if (obsObj.rank === RANK.MAJOR_FEAST) p.push(`<span class="pill major-pill">Major Feast</span>`);
+      if (isFastDay) p.push(`<span class="pill fast-pill">Fast</span>`);
+      if (obsObj.specialDevotion) p.push(`<span class="pill devotion-pill" title="${escapeHtml(obsObj.specialDevotion.reason || "")}">${escapeHtml(obsObj.specialDevotion.label)}</span>`);
+      if (obsObj.isOptional || obsObj.isLesserFeast) p.push(`<span class="pill opt-pill">Day of Optional Observance</span>`);
+      if (obsObj.isTrial) p.push(`<span class="pill trial-pill">Trial</span>`);
+      return p.join("");
+    };
+
     document.getElementById("inspectorBadges").innerHTML = `
       <span class="pill lang-pill">${isTrad ? "Rite I (Traditional Language)" : "Rite II (Contemporary Language)"}</span>
       <span class="pill">Liturgical Year ${cycles.litSpan}</span>
       <span class="pill">Sunday Cycle ${cycles.sundayYear}</span>
       <span class="pill">Daily Office Year ${cycles.dailyYear}</span>
-      ${(dayInfo.isOptional || dayInfo.isLesserFeast) ? `<span class="pill opt-pill">Optional Celebration</span>` : ""}
+      ${getObsPillsHtml(dayInfo)}
     `;
 
     const vLbl = "Evening Prayer";
@@ -4855,6 +5507,7 @@
         <div class="bound-info">
           <strong>${escapeHtml(primaryOfficialTitle)}</strong>
           <div class="bound-times">${slices.length > 1 ? `Daytime observance (${slices[0].sliceStart} – ${slices[0].sliceEnd})` : `Primary liturgical observance (${slices[0].sliceStart} – ${slices[0].sliceEnd})`}</div>
+          ${getObsPillsHtml(primaryObs) ? `<div class="cel-pills">${getObsPillsHtml(primaryObs)}</div>` : ""}
         </div>
       </div>
     `;
@@ -4867,6 +5520,7 @@
           <div class="bound-info">
             <strong>${escapeHtml(displayTitle(eveObs, settings))}</strong>
             <div class="bound-times">Commences on this civil date at ${escapeHtml(slices[1].sliceStart)}</div>
+            ${getObsPillsHtml(eveObs) ? `<div class="cel-pills">${getObsPillsHtml(eveObs)}</div>` : ""}
           </div>
         </div>
       `;
@@ -5088,7 +5742,7 @@
         // Dedicated Transition moment: show ONLY changed cloths & candles (from → bold to)
         const dCloths = (ev.transitionDiff && ev.transitionDiff.diffCloths) || [];
         if (dCloths.length > 0) {
-          detailsHtml += `<div class="cloth-table">`;
+          detailsHtml += `<div class="cloth-table"><div class="section-head">Altar Cloths</div><div class="section-cite">PH; RN</div>`;
           for (const d of dCloths) {
             const dotStyle = d.kind === "base"
               ? `background:${d.toObj.hex}; color:${d.toObj.textHex}; ${d.toObj.borderBottom ? "border-bottom:3px solid " + d.toObj.borderBottom : ""}`
@@ -5102,13 +5756,13 @@
         }
         const dCandles = (ev.transitionDiff && ev.transitionDiff.diffCandles) || [];
         if (dCandles.length > 0) {
-          detailsHtml += `<div class="candle-table">` + dCandles.map(c => `<div class="candle-row"><strong>${escapeHtml(c.label)}:</strong><span>${escapeHtml(c.fromText)} → <strong style="font-weight:700;">${escapeHtml(c.toText)}</strong></span></div>`).join("") + `</div>`;
+          detailsHtml += renderHomeSectionBoxes(dCandles, true, escapeHtml);
         }
       } else {
         // Actual liturgical moment: show steady state ONLY (no transition arrows)
         if (useInvented) {
           if (ev.base || ev.top) {
-            detailsHtml += `<div class="cloth-table">`;
+            detailsHtml += `<div class="cloth-table"><div class="section-head">Altar Cloths</div><div class="section-cite">PH; RN</div>`;
             if (ev.base) {
               detailsHtml += `<div class="cloth-row"><span class="cloth-dot" style="background:${ev.base.hex}; color:${ev.base.textHex}; ${ev.base.borderBottom ? "border-bottom:3px solid " + ev.base.borderBottom : ""}">B</span><strong>Base Cloth:</strong><span>${escapeHtml(ev.base.name)}</span></div>`;
             }
@@ -5122,11 +5776,67 @@
           const dotStyle = ev.tradColor.isBare
             ? `background:transparent; border:1.5px dashed #b8ae9b; color:#2e261d;`
             : `background:${ev.tradColor.hex}; color:${ev.tradColor.textHex};`;
-          detailsHtml += `<div class="cloth-table"><div class="cloth-row"><span class="cloth-dot" style="${dotStyle}">C</span><strong>Altar Color:</strong><span>${escapeHtml(ev.tradColor.name)}</span></div></div>`;
+          detailsHtml += `<div class="cloth-table"><div class="section-head">Altar Cloths</div><div class="section-cite">PH; RN</div><div class="cloth-row"><span class="cloth-dot" style="${dotStyle}">C</span><strong>Altar Color:</strong><span>${escapeHtml(ev.tradColor.name)}</span></div></div>`;
         }
-        const candleRowsHtml = (ev.candles || []).map(c => `<div class="candle-row"><strong>${escapeHtml(c.label)}:</strong><span>${escapeHtml(c.text)}</span></div>`);
-        if (candleRowsHtml.length > 0) {
-          detailsHtml += `<div class="candle-table">` + candleRowsHtml.join("") + `</div>`;
+        const rowsToRender = (ev.candles || []).slice();
+        const momentVerse = getMomentPrincipalVerse(ev);
+        const boldVerseInText = (rawStr) => {
+          const esc = escapeHtml(rawStr);
+          if (!momentVerse) return esc;
+          const escV = escapeHtml(momentVerse);
+          return esc.split(escV).join(`<strong>${escV}</strong>`);
+        };
+        const bColor = (ev.base && ev.base.name) || (ev.tradColor && ev.tradColor.name) || "Seasonal";
+        if (momentVerse) {
+          rowsToRender.push({ label: "Bible", text: `${bColor} bookmark — open to ${momentVerse} (PH)`, boldTarget: momentVerse });
+        } else {
+          rowsToRender.push({ label: "Bible", text: `${bColor} bookmark — closed (PH)` });
+        }
+        if (rowsToRender.length > 0) {
+          let boxesHtml = renderHomeSectionBoxes(rowsToRender, false, escapeHtml);
+          if (momentVerse) {
+            const escV = escapeHtml(momentVerse);
+            boxesHtml = boxesHtml.replace(`open to ${escV}`, `open to <strong>${escV}</strong>`);
+          }
+          detailsHtml += boxesHtml;
+        }
+        const propLines = [];
+        if (ev.proper) propLines.push(`<div><strong>Proper:</strong> Proper ${escapeHtml(String(ev.proper))}</div>`);
+        if (ev.readings) {
+          if (ev.readingsLabel) propLines.push(`<div><strong>${escapeHtml(ev.readingsLabel)}</strong></div>`);
+          if (ev.readings.ot && ev.readings.ot !== "—") propLines.push(`<div><strong>OT:</strong> ${boldVerseInText(ev.readings.ot)}</div>`);
+          if (ev.readings.ps && ev.readings.ps !== "—") propLines.push(`<div><strong>Psalm:</strong> ${boldVerseInText(ev.readings.ps)}</div>`);
+          if (ev.readings.ep && ev.readings.ep !== "—") propLines.push(`<div><strong>Epistle:</strong> ${boldVerseInText(ev.readings.ep)}</div>`);
+          if (ev.readings.go && ev.readings.go !== "—") propLines.push(`<div><strong>Gospel:</strong> ${boldVerseInText(ev.readings.go)}</div>`);
+          if (ev.readingsCite) propLines.push(`<div style="color:var(--muted); font-size:0.72rem;">${escapeHtml(ev.readingsCite)}</div>`);
+        }
+        if (ev.psalterText) {
+          propLines.push(`<div><strong>30-Day Psalter:</strong> ${boldVerseInText(ev.psalterText)}</div><div style="color:var(--muted); font-size:0.72rem;">BCP pp. 585–808</div>`);
+        }
+        if (ev.openingSentence) {
+          propLines.push(`<div><strong>Opening Sentence:</strong> ${boldVerseInText(ev.openingSentence.ref)}</div><div style="color:var(--muted); font-size:0.72rem;">${escapeHtml(ev.openingSentence.cite)}</div>`);
+        }
+        if (ev.canticle) {
+          propLines.push(`<div><strong>Canticle:</strong> ${boldVerseInText(ev.canticle.ref)}</div><div style="color:var(--muted); font-size:0.72rem;">${escapeHtml(ev.canticle.cite)}</div>`);
+        }
+        if (ev.officeReadingsText) {
+          const yrTag = ev.officeYear ? ` (Year ${ev.officeYear})` : "";
+          propLines.push(`<div><strong>Daily Office Readings${escapeHtml(yrTag)}:</strong> ${boldVerseInText(ev.officeReadingsText)}</div>${ev.officeReadingsCite ? `<div style="color:var(--muted); font-size:0.72rem;">${escapeHtml(ev.officeReadingsCite)}</div>` : ""}`);
+        }
+        if (ev.noondayScripture) {
+          propLines.push(`<div><strong>Scripture:</strong> ${boldVerseInText(ev.noondayScripture.refs)}</div><div style="color:var(--muted); font-size:0.72rem;">${escapeHtml(ev.noondayScripture.cite)}</div>`);
+        }
+        if (ev.complineScripture) {
+          propLines.push(`<div><strong>Scripture:</strong> ${boldVerseInText(ev.complineScripture.refs)}</div><div style="color:var(--muted); font-size:0.72rem;">${escapeHtml(ev.complineScripture.cite)}</div>`);
+        }
+        if (ev.specialOccasionCite) {
+          propLines.push(`<div><strong>Special Occasion:</strong> ${escapeHtml(ev.specialOccasionCite)}</div>`);
+        }
+        if (propLines.length > 0) {
+          detailsHtml += `<div class="readings-mini"><div class="section-head">Propers</div>${propLines.join("")}</div>`;
+        }
+        if (ev.devotion) {
+          detailsHtml += `<div class="devotion-box"><div class="section-head">Daily Devotion</div><div>${boldVerseInText(ev.devotion.refs)}</div><div style="color:var(--muted); font-size:0.72rem;">${escapeHtml(ev.devotion.cite)}</div></div>`;
         }
       }
 
@@ -5139,33 +5849,88 @@
           <div class="${cardClasses}">
             <div class="tl-top">
               <div class="tl-left">
-                <span class="${dayChipClass}">${escapeHtml(ev.dayRel)}</span>
+                ${ev.isTransition && !ev.isStrip ? "" : `<span class="${dayChipClass}">${escapeHtml(ev.dayRel)}</span>`}
                 ${primaryBadgesHtml}
-                <span class="tl-when">${escapeHtml(ev.dateStr)}${ev.momentLabel ? ` &bull; ${escapeHtml(ev.momentLabel)}` : ""}</span>
+                ${ev.isTransition && !ev.isStrip ? "" : `<span class="tl-when">${escapeHtml(ev.dateStr)}${ev.momentLabel ? ` &bull; ${escapeHtml(ev.momentLabel)}` : ""}</span>`}
               </div>
               ${secondaryBadgesHtml ? `<span class="badge-row">${secondaryBadgesHtml}</span>` : ""}
             </div>
-            <div class="tl-title">${escapeHtml(ev.title)}</div>
+            ${ev.isTransition && !ev.isStrip ? "" : `<div class="tl-title">${escapeHtml(ev.title)}</div>`}
             <div class="tl-details">${detailsHtml}</div>
           </div>
         </div>
       `;
     }
 
-    const maxRails = Math.max(1, ...events.map(ev => (ev.seasons || []).length));
+    // Interleave ↑ D−N ↑ and ↓ D+N ↓ divider rows between relative day groups
+    const getDayBucket = (ev) => {
+      if (ev.dayRel === "D−2" || ev.dayRel === "D−1") return -1;
+      if (ev.dayRel === "D+1" || ev.dayRel === "D+2") return 1;
+      return 0;
+    };
+    const rowItems = [];
+    let prevBucket = null;
+    for (let i = 0; i < events.length; i++) {
+      const b = getDayBucket(events[i]);
+      if (prevBucket === -1 && b >= 0) {
+        const prevRel = events[i - 1].dayRel || "D−1";
+        rowItems.push({ isDayDivider: true, label: `↑ ${prevRel} ↑`, seasons: events[i].seasons || [] });
+      }
+      if (prevBucket !== null && prevBucket <= 0 && b === 1) {
+        const nextRel = events[i].dayRel || "D+1";
+        rowItems.push({ isDayDivider: true, label: `↓ ${nextRel} ↓`, seasons: events[i].seasons || [] });
+      }
+      rowItems.push(events[i]);
+      prevBucket = b;
+    }
+
+    // Assign each unique season a stable rail column so it stays aligned across gaps (e.g., transitions)
+    const seasonOrder = [];
+    const seasonBounds = new Map();
+    for (let i = 0; i < rowItems.length; i++) {
+      for (const sName of (rowItems[i].seasons || [])) {
+        if (!seasonBounds.has(sName)) {
+          seasonOrder.push(sName);
+          seasonBounds.set(sName, { start: i, end: i });
+        } else {
+          seasonBounds.get(sName).end = i;
+        }
+      }
+    }
+    const railColBySeason = new Map();
+    const colIntervals = [];
+    for (const sName of seasonOrder) {
+      const { start, end } = seasonBounds.get(sName);
+      let placed = -1;
+      for (let c = 0; c < colIntervals.length; c++) {
+        const overlaps = colIntervals[c].some(iv => start <= iv.end && end >= iv.start);
+        if (!overlaps) {
+          placed = c;
+          break;
+        }
+      }
+      if (placed === -1) {
+        placed = colIntervals.length;
+        colIntervals.push([]);
+      }
+      colIntervals[placed].push({ start, end });
+      railColBySeason.set(sName, placed);
+    }
+
+    const maxRails = Math.max(1, colIntervals.length);
     tlList.style.gridTemplateColumns = `${"28px ".repeat(maxRails)}minmax(0, 1fr)`;
 
     let gridHtml = "";
     for (let col = 0; col < maxRails; col++) {
       let i = 0;
-      while (i < events.length) {
-        const sName = (events[i].seasons || [])[col];
+      while (i < rowItems.length) {
+        const sName = (rowItems[i].seasons || []).find(s => railColBySeason.get(s) === col);
         if (!sName) {
           i++;
           continue;
         }
         let j = i + 1;
-        while (j < events.length && (events[j].seasons || [])[col] === sName) {
+        while (j < rowItems.length && (rowItems[j].seasons || []).find(s => railColBySeason.get(s) === col) === sName) {
           j++;
         }
         const pal = getSeasonPalette(sName);
@@ -5174,15 +5939,35 @@
         i = j;
       }
     }
-    for (let i = 0; i < events.length; i++) {
-      gridHtml += `<div style="grid-column:${maxRails + 1}; grid-row:${i + 1}; min-width:0;">${renderEventCardHtml(events[i])}</div>`;
+    for (let i = 0; i < rowItems.length; i++) {
+      const item = rowItems[i];
+      if (item.isDayDivider) {
+        gridHtml += `<div class="day-divider" style="grid-column:${maxRails + 1}; grid-row:${i + 1};"><span>${escapeHtml(item.label)}</span></div>`;
+      } else {
+        gridHtml += `<div style="grid-column:${maxRails + 1}; grid-row:${i + 1}; min-width:0;">${renderEventCardHtml(item)}</div>`;
+      }
     }
     tlList.innerHTML = gridHtml;
 
     const optBox = document.getElementById("optionalNotesBox");
-    optBox.innerHTML = (dayInfo.optional && dayInfo.optional.length > 0)
-      ? `<div class="optional-note"><strong>Optional and Transferred Commemorations:</strong> ${dayInfo.optional.map(escapeHtml).join("; ")}</div>`
-      : "";
+    const optNotesParts = [];
+    if (dayInfo.specialDevotion) {
+      optNotesParts.push(`<div class="optional-note"><strong>${escapeHtml(dayInfo.specialDevotion.label)}:</strong> ${escapeHtml(dayInfo.specialDevotion.reason)}</div>`);
+    }
+    if (dayInfo.optional && dayInfo.optional.length > 0) {
+      const optHtml = dayInfo.optional.map(item => {
+        const s = String(item);
+        if (s.startsWith("Trial-Use Commemoration: ")) {
+          return `<span class="pill trial-pill inline-trial-pill">Trial</span>${escapeHtml(s.slice("Trial-Use Commemoration: ".length))}`;
+        }
+        return escapeHtml(s);
+      }).join("; ");
+      optNotesParts.push(`<div class="optional-note"><strong>Optional and Transferred Commemorations:</strong> ${optHtml}</div>`);
+    }
+    if (dayInfo.optionalObservanceNotes && dayInfo.optionalObservanceNotes.length > 0) {
+      optNotesParts.push(`<div class="optional-note"><strong>Days of Optional Observance Available:</strong> ${dayInfo.optionalObservanceNotes.map(escapeHtml).join("; ")}</div>`);
+    }
+    optBox.innerHTML = optNotesParts.join("");
   }
 
   function escapeHtml(str) {
